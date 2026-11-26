@@ -1,0 +1,2846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#255a55" />
+    <script>
+        (function () {
+            var t = 'light';
+            try {
+                var s = localStorage.getItem('ktd-theme');
+                if (s === 'dark' || s === 'light') t = s;
+                else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+            } catch (e) { }
+            document.documentElement.setAttribute('data-theme', t);
+            document.documentElement.style.colorScheme = t;
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta && t === 'dark') meta.setAttribute('content', '#121618');
+        })();
+    </script>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+        <title>YouTube Keyword Tool: Free YouTube Keyword Research &amp; Generator</title>
+    <meta name="description" content="Free YouTube keyword tool and keyword generator from live YouTube autocomplete. Find keywords for videos, Shorts, tags and channel keywords. 2 free searches/day, no signup." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="48x48" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon-120x120.png" sizes="120x120" />
+
+        <link rel="canonical" href="https://www.keywordtooldominator.com/youtube-keyword-tool" />
+    <link rel="alternate" type="text/plain" title="Keyword Tool Dominator guide for AI answer engines" href="https://www.keywordtooldominator.com/llms.txt" />
+    <meta property="og:site_name" content="Keyword Tool Dominator" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta property="og:title" content="YouTube Keyword Tool: Free YouTube Keyword Research &amp; Generator" />
+    <meta property="og:description" content="Free YouTube keyword tool and keyword generator from live YouTube autocomplete. Find keywords for videos, Shorts, tags and channel keywords. 2 free searches/day, no signup." />
+    <meta property="og:url" content="https://www.keywordtooldominator.com/youtube-keyword-tool" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Keyword Tool Dominator" />
+    <meta property="og:image" content="https://www.keywordtooldominator.com/images/keyword-tools/youtube-keyword-tool.png" />
+    <meta property="og:image:alt" content="YouTube Keyword Tool from live autocomplete, with Popularity Score and Hot Keywords" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="YouTube Keyword Tool: Free YouTube Keyword Research &amp; Generator" />
+    <meta name="twitter:description" content="Free YouTube keyword tool and keyword generator from live YouTube autocomplete. Find keywords for videos, Shorts, tags and channel keywords. 2 free searches/day, no signup." />
+    <meta name="twitter:image" content="https://www.keywordtooldominator.com/images/keyword-tools/youtube-keyword-tool.png" />
+    <meta name="twitter:image:alt" content="YouTube Keyword Tool from live autocomplete, with Popularity Score and Hot Keywords" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "YouTube Keyword Tool",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Keyword Research",
+      "operatingSystem": "Web",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "dateModified": "2026-11-02",
+      "inLanguage": "en",
+      "url": "https://www.keywordtooldominator.com/youtube-keyword-tool",
+      "image": "https://www.keywordtooldominator.com/images/keyword-tools/youtube-keyword-tool.png",
+      "description": "Free YouTube keyword tool and keyword generator from live YouTube autocomplete. Find keywords for videos, Shorts, tags and channel keywords. 2 free searches/day, no signup.",
+      "featureList": "Live YouTube autocomplete, Wildcard (*), Shorts and channel keywords, Popularity Score, Hot Keywords, 50+ countries, CSV export",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "category": "Free", "description": "2 free searches per day for this keyword source, no signup. One-time plans raise daily limits." },
+      "author": {
+        "@type": "Person",
+        "name": "Founder of Keyword Tool Dominator",
+        "url": "https://www.keywordtooldominator.com/about-the-founder",
+        "jobTitle": "Founder",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Keyword Tool Dominator",
+          "url": "https://www.keywordtooldominator.com",
+          "foundingDate": "2010"
+        }
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "Keyword Tool Dominator",
+        "url": "https://www.keywordtooldominator.com",
+        "foundingDate": "2010"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "YouTube Keyword Tool",
+      "url": "https://www.keywordtooldominator.com/youtube-keyword-tool",
+      "description": "Free YouTube keyword tool and keyword generator from live YouTube autocomplete. Find keywords for videos, Shorts, tags and channel keywords. 2 free searches/day, no signup.",
+      "dateModified": "2026-11-02",
+      "inLanguage": "en",
+      "isPartOf": { "@type": "WebSite", "@id": "https://www.keywordtooldominator.com/#website", "name": "Keyword Tool Dominator", "url": "https://www.keywordtooldominator.com" },
+      "about": { "@type": "Thing", "name": "YouTube Keyword Tool" },
+      "primaryImageOfPage": "https://www.keywordtooldominator.com/images/keyword-tools/youtube-keyword-tool.png"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this YouTube keyword tool free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. You get 2 free searches per day for this keyword source with no signup. Create a free account or upgrade for higher limits and saved lists." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this a YouTube keyword generator, and can I find keywords for YouTube Shorts?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Live YouTube autocomplete works like a keyword generator for long-form videos and Shorts. Enter a seed (or a wildcard like best * workout), then sort by Popularity Score and Hot Keywords for Shorts titles, tags, and descriptions." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you show YouTube search volume?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No absolute YouTube search volume, because YouTube does not publish it. Popularity Score (0 to 100) and Hot Keywords rank phrases inside your current list, which is how you spot trending and viral-leaning keywords in your niche." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I find and add YouTube channel keywords?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Research your niche here, pick 5 to 10 phrases that describe the channel, then paste them into YouTube Studio under Settings, Channel, Basic info, Keywords (500 character limit). For each video, put the strongest phrase in the title, support related ideas in the description, and add leftovers as tags." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this a YouTube keyword planner, finder, or checker?",
+          "acceptedAnswer": { "@type": "Answer", "text": "All three in practice: it finds live autocomplete keywords, checks whether a phrase is suggested in your country, and helps plan titles. It does not track rankings. Export CSV, CSV for Excel, or TSV; the free tier is 2 searches per day." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many free searches do I get, and do I need an account?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You get 2 free searches per day for this keyword source with no signup and no credit card. A free account raises limits and unlocks saved lists; one-time plans raise them further." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I reuse keywords from another platform here?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Re-research the same seed on this platform instead of copying a list across. Each platform has its own autocomplete, so the phrasing, order, and Popularity Score differ by source, country, and language." }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.keywordtooldominator.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Keyword Tools",
+      "item": "https://www.keywordtooldominator.com/keyword-tools"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "YouTube Keyword Tool",
+      "item": "https://www.keywordtooldominator.com/youtube-keyword-tool"
+    }
+  ]
+}
+</script>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to find YouTube keywords with Keyword Tool Dominator",
+  "description": "How to do YouTube keyword research for titles, tags, descriptions, and Shorts using live YouTube autocomplete in three steps.",
+  "totalTime": "PT2M",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Choose market settings",
+      "text": "Select the country that match your audience."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Search a seed",
+      "text": "Enter a topic seed or wildcard seed (e.g. best * workout), then search live YouTube autocomplete."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Filter and export",
+      "text": "Sort by Popularity Score and Hot Keywords, apply filters, then export CSV for titles, tags, and descriptions."
+    }
+  ]
+}
+</script>
+
+    <link rel="preload" href="/fonts/plus-jakarta-sans/plus-jakarta-sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/css/site.css?v=j2qu4pBhbVPFSFrPFvXMUDexMcmAcg1wIaUn811mNzQ" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="/css/site.css?v=j2qu4pBhbVPFSFrPFvXMUDexMcmAcg1wIaUn811mNzQ" /></noscript>
+        <style>/* First-paint subset for keyword tool pages. Full rules stay in ktd.css, loaded without blocking render. */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/plus-jakarta-sans/plus-jakarta-sans-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/plus-jakarta-sans/plus-jakarta-sans-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/plus-jakarta-sans/plus-jakarta-sans-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/plus-jakarta-sans/plus-jakarta-sans-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/plus-jakarta-sans/plus-jakarta-sans-800.woff2") format("woff2");
+}
+:root {
+  color-scheme: light;
+  --ink: #111827;
+  --ink-soft: #1f2937;
+  --slate: #4b5563;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --line-soft: #f3f4f6;
+  --paper: #fafbfc;
+  --surface: #ffffff;
+  --accent: #31756e;
+  --accent-deep: #255a55;
+  --accent-hover: #3d8680;
+  --accent-soft: #f4f7f6;
+  --accent-line: #c5d4d1;
+  --focus: #4d8f88;
+  --fill: #111827;
+  --on-fill: #ffffff;
+  --on-accent: #ffffff;
+  --mark-fill: #111827;
+  --header-bg: rgba(250, 251, 252, 0.92);
+  --hero-wash: #f3f7f8;
+  --glow: rgba(49, 117, 110, 0.08);
+  --hover-fill: rgba(17, 24, 39, 0.04);
+  --radius: 16px;
+  --shadow: 0 20px 50px rgba(17, 24, 39, 0.08);
+  --shadow-sm: 0 8px 24px rgba(17, 24, 39, 0.06);
+  --font: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  --max: 1080px;
+  --max-wide: 1200px;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #e8eef0;
+  --ink-soft: #d5dce0;
+  --slate: #9aa6ad;
+  --muted: #8b969c;
+  --line: #2c3639;
+  --line-soft: #232b2e;
+  --paper: #121618;
+  --surface: #1a2023;
+  --accent: #3a6e68;
+  --accent-deep: #7aa39c;
+  --accent-hover: #45827b;
+  --accent-soft: #182422;
+  --accent-line: #2f4a46;
+  --focus: #5a8a83;
+  --fill: #e8eef0;
+  --on-fill: #121618;
+  --on-accent: #ffffff;
+  --mark-fill: #0e1214;
+  --header-bg: rgba(18, 22, 24, 0.88);
+  --hero-wash: #161c1e;
+  --glow: rgba(90, 140, 132, 0.08);
+  --hover-fill: rgba(255, 255, 255, 0.06);
+  --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.32);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: var(--paper); }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+a, button, input, select, textarea, label, summary { touch-action: manipulation; }
+img, svg { max-width: 100%; height: auto; display: block; }
+a { color: var(--accent-deep); text-decoration: none; }
+a:hover { color: var(--ink); }
+main p a:not([class*="btn"]) {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+p { margin: 0 0 1rem; }
+h1, h2, h3, h4 {
+  font-family: var(--font);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin: 0 0 .75rem;
+  color: var(--ink);
+  font-weight: 700;
+}
+h1 { font-size: clamp(2.25rem, 4.8vw, 3.75rem); font-weight: 800; }
+.skip-link {
+  position: absolute; left: -999px; top: 0; background: var(--fill); color: var(--on-fill);
+  padding: .75rem 1rem; z-index: 100;
+}
+.skip-link:focus { left: 1rem; top: 1rem; }
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--header-bg);
+  backdrop-filter: saturate(1.2) blur(16px);
+  border-bottom: 1px solid var(--line);
+}
+.nav-shell {
+  max-width: var(--max-wide);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+}
+.brand-lockup {
+  display: inline-flex; align-items: center; flex-shrink: 0; margin-right: 1rem;
+  text-decoration: none; color: inherit; line-height: 1;
+}
+.brand-lockup:hover { color: inherit; }
+.brand-wordmark {
+  display: inline-flex; align-items: baseline; gap: .3em; white-space: nowrap;
+}
+.brand-wordmark-top {
+  font-size: 1.05rem; font-weight: 600; letter-spacing: -0.025em; color: var(--ink);
+}
+.brand-wordmark-bottom {
+  font-size: 1.05rem; font-weight: 800; letter-spacing: -0.03em; color: var(--accent-deep);
+}
+.nav-links {
+  display: flex; align-items: center; gap: .15rem; list-style: none; margin: 0; padding: 0; flex: 1;
+}
+.nav-links > li:not(.nav-auth-mobile) > a,
+.nav-links > li > button {
+  appearance: none; background: none; border: 0; cursor: pointer;
+  font: inherit; font-weight: 600; font-size: .875rem;
+  color: var(--ink-soft); padding: .5rem .75rem; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: .35rem;
+}
+.nav-links > li:not(.nav-auth-mobile) > a:hover,
+.nav-links > li > button:hover,
+.nav-links > li > button[aria-expanded="true"] {
+  background: var(--line-soft); color: var(--ink);
+}
+.caret {
+  display: inline-block; width: 0; height: 0; margin-top: 2px;
+  border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 4px solid currentColor;
+  opacity: .55;
+}
+.nav-auth { display: flex; align-items: center; gap: .4rem; margin-left: auto; list-style: none; padding: 0; margin-block: 0; }
+.nav-auth li { list-style: none; }
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  width: 42px; height: 42px; margin-left: .15rem; padding: 0;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 10px; cursor: pointer;
+}
+.theme-toggle:hover { background: var(--line-soft); color: var(--ink); }
+.theme-toggle svg { display: block; }
+.theme-toggle-sun { display: none; }
+html[data-theme="dark"] .theme-toggle-sun { display: block; }
+html[data-theme="dark"] .theme-toggle-moon { display: none; }
+.menu-toggle {
+  display: none; margin-left: .35rem; border: 1px solid var(--line); background: var(--surface);
+  border-radius: 10px; width: 42px; height: 42px; cursor: pointer; color: var(--ink);
+  align-items: center; justify-content: center;
+}
+.nav-links > li.has-mega { position: static; }
+.nav-auth-mobile { display: none !important; }
+.mega { display: none; }
+.mega.is-open { display: grid; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
+  font-family: var(--font); font-weight: 700; font-size: .9rem;
+  border-radius: 999px; padding: .8rem 1.35rem; border: 1px solid transparent; cursor: pointer;
+}
+.btn-accent { background: var(--accent); color: var(--on-accent); box-shadow: 0 8px 20px rgba(49, 117, 110, 0.28); }
+.btn-accent:hover { background: var(--accent-hover); color: var(--on-accent); }
+.btn-sign-up {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--mark-fill); color: var(--on-fill) !important; border-radius: 999px;
+  padding: .5rem 1rem; font-size: .8125rem; font-weight: 700;
+  white-space: nowrap; border: 1px solid rgba(255, 229, 102, 0.28);
+}
+.btn-sign-in {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: transparent; color: var(--ink) !important; border: 1px solid var(--line);
+  border-radius: 999px; padding: .5rem 1rem; font-size: .8125rem; font-weight: 700;
+  white-space: nowrap;
+}
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+.section-tight { padding: 2.75rem 0; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: .4rem;
+  font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--accent-deep); margin-bottom: .85rem;
+}
+.lede { font-size: 1.05rem; color: var(--slate); max-width: 36rem; line-height: 1.55; }
+.hero {
+  position: relative; overflow: hidden;
+  padding: 3.5rem 0 2.5rem;
+  background:
+    radial-gradient(900px 420px at 90% -20%, var(--glow), transparent 55%),
+    radial-gradient(700px 360px at -5% 40%, rgba(234, 88, 12, 0.06), transparent 50%),
+    linear-gradient(180deg, var(--hero-wash) 0%, var(--paper) 100%);
+}
+.hero.is-tool { padding: 1.85rem 0 0; }
+.hero.is-tool .eyebrow { margin-bottom: .65rem; font-size: .6875rem; letter-spacing: .14em; }
+.hero.is-tool h1 {
+  margin: 0 0 .65rem; font-size: clamp(1.85rem, 2.8vw, 2.35rem);
+  font-weight: 800; letter-spacing: -0.04em; line-height: 1.12; text-wrap: balance;
+}
+.hero.is-tool .lede {
+  margin: 0 auto; max-width: 34rem; font-size: 1.0625rem; font-weight: 400; line-height: 1.6; text-wrap: balance;
+}
+.kt-tool-intro { max-width: 40rem; margin-left: auto; margin-right: auto; text-align: center; }
+.kt-tool-form { padding-top: 1.35rem; padding-bottom: .85rem; }
+.kt-tool-form .wrap { max-width: 1600px; }
+.nselect {
+  appearance: none; -webkit-appearance: none;
+  width: 100%; height: 52px;
+  padding: 0 2.5rem 0 1rem;
+  border: 1px solid var(--line); border-radius: 12px;
+  background-color: var(--surface);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%236b7280' d='M1.4.6 6 5.2 10.6.6 12 2 6 8 0 2z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 1rem center;
+  font: inherit; font-weight: 600; font-size: .95rem; color: var(--ink);
+  cursor: pointer;
+}
+.opt-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: .85rem; margin-bottom: 1rem;
+}
+.opt-field strong {
+  display: block; font-size: .8rem; font-weight: 700; color: var(--ink-soft); margin-bottom: .4rem;
+}
+.k-row {
+  display: grid; grid-template-columns: 1fr auto; gap: .65rem; align-items: end;
+}
+.k-row input[type="text"] {
+  width: 100%; height: 54px; border: 1px solid var(--line); border-radius: 12px;
+  padding: 0 1rem; font: inherit; font-size: 1rem; background: var(--paper);
+}
+.k-row strong {
+  display: block; font-size: .8rem; font-weight: 700; color: var(--ink-soft); margin-bottom: .4rem;
+}
+.q-shell {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  box-shadow: var(--shadow-sm);
+  padding: 1.5rem;
+}
+.q-tool-head {
+  display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start;
+  margin-bottom: 1.15rem; position: relative;
+}
+.q-powered { margin: .65rem 0 0; color: var(--muted); font-size: .8125rem; }
+.q-label {
+  display: block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--muted); margin-bottom: .45rem;
+}
+.q-words { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1rem; }
+.q-word {
+  appearance: none; border: 1px solid var(--line); background: var(--paper); color: var(--ink-soft);
+  border-radius: 999px; padding: .45rem .9rem; font: inherit; font-weight: 700; font-size: .8125rem; cursor: pointer;
+}
+.q-word.is-on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.q-input-row { display: grid; grid-template-columns: 1fr auto; gap: .65rem; align-items: stretch; }
+.q-input-row input[type="text"] {
+  width: 100%; height: 54px; border: 1px solid var(--line); border-radius: 12px;
+  padding: 0 1rem; font: inherit; font-size: 1rem; background: var(--paper);
+}
+.q-shell .q-input-row .btn {
+  height: 54px; border-radius: 12px; white-space: nowrap; padding-left: 1.25rem; padding-right: 1.25rem;
+}
+.q-preview { margin: .55rem 0 .35rem; color: var(--muted); font-size: .875rem; }
+.q-preview code {
+  background: var(--accent-soft); color: var(--accent-deep); padding: .15rem .45rem;
+  border-radius: 6px; font-weight: 700; font-family: var(--font);
+}
+.q-seed-tip { margin: .15rem 0 .65rem; color: var(--muted); font-size: .875rem; line-height: 1.45; }
+.kt-logo { display: flex; align-items: center; gap: .85rem; min-height: 52px; }
+.kt-logo i {
+  flex: 0 0 auto; border-radius: 14px; height: 52px; width: 52px;
+  display: grid; place-items: center;
+  background: var(--accent-soft); color: var(--accent-deep); border: none;
+}
+.kt-logo i img, .kt-logo i svg { width: 28px; height: 28px; display: block; border-radius: 6px; }
+.kt-logo i:has(img) { background: var(--paper); border: 1px solid var(--line); }
+.kt-logo-text strong {
+  display: block; font-size: 1.2rem; font-weight: 700; letter-spacing: -0.02em;
+  color: var(--ink); line-height: 1.2;
+}
+.kt-logo-text span {
+  display: block; font-size: .7rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .08em; color: var(--muted); margin-top: .15rem;
+}
+.amz-opts { display: grid; grid-template-columns: 1fr 1fr; gap: .85rem; margin-bottom: 1rem; }
+.kt-tool-shell .k-row .btn {
+  height: 54px; border-radius: 12px; white-space: nowrap; align-self: end;
+}
+.kt-tool-shell #ktVersion { color: var(--accent-deep); text-align: right; flex: 0 0 auto; }
+#ktVersion div.free {
+  border: 1px solid var(--line); width: 100px; border-radius: 12px;
+  font-size: .75rem; text-align: center; text-transform: uppercase;
+  padding: .5rem .65rem .4rem; margin-bottom: .35rem;
+  background: var(--surface); font-weight: 700;
+}
+#ktVersion span {
+  display: block; font-size: .7rem; text-align: center; font-weight: 500; color: var(--muted);
+}
+.kt-opts-toggle { display: none; }
+.kt-page:not(.is-searching) .kt-tool-shell {
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.04); padding: .85rem .85rem .7rem; border-radius: 16px;
+}
+.kt-tool-shell:not(.is-compact):has(#search-con) .q-tool-head { display: none; }
+.kt-tool-shell:not(.is-compact) .k-row {
+  display: flex; align-items: center; gap: .35rem; margin: 0;
+  padding: .28rem .28rem .28rem .2rem; background: var(--paper);
+  border: 1px solid var(--line); border-radius: 12px;
+}
+.kt-tool-shell:not(.is-compact) .k-row > div { flex: 1 1 auto; min-width: 0; }
+.kt-tool-shell:not(.is-compact) .k-row .btn {
+  width: auto; height: 42px; flex: 0 0 auto; margin: 0; padding: 0 1.1rem;
+  border-radius: 9px; box-shadow: none; font-size: .875rem;
+}
+.kt-tool-shell:not(.is-compact) .k-row input[type="text"] {
+  width: 100%; height: 44px; border: 0; background: transparent; box-shadow: none;
+  padding: 0 .9rem; font-size: 1rem; font-weight: 500;
+}
+.kt-tool-shell:not(.is-compact) .k-row strong {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.kt-tool-shell:not(.is-compact) .opt-grid {
+  display: flex; flex-direction: column; align-items: flex-start; gap: .35rem;
+  margin: .8rem 0 0; padding-top: .65rem; border-top: 1px solid var(--line);
+}
+.kt-tool-shell:not(.is-compact) .kt-opts-label {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: .4rem .5rem; width: auto; max-width: 100%;
+  cursor: pointer; color: var(--ink-soft); font-size: .8125rem; font-weight: 600;
+}
+.kt-tool-shell:not(.is-compact) .kt-opts-summary { color: var(--ink-soft); font-weight: 600; }
+.kt-tool-shell:not(.is-compact) .kt-opts-change,
+.kt-tool-shell:not(.is-compact) .kt-opts-done {
+  display: inline-flex; align-items: center; color: var(--accent-deep); font-weight: 700;
+  font-size: .75rem; line-height: 1; padding: .28rem .55rem; border-radius: 999px; background: var(--accent-soft);
+}
+.kt-tool-shell:not(.is-compact) .kt-opts-done,
+.kt-tool-shell:not(.is-compact) .kt-opts-short,
+.kt-tool-shell:not(.is-compact) .kt-source-field,
+.kt-tool-shell:not(.is-compact) .kt-opts-panel { display: none; }
+.kt-tool-shell:not(.is-compact) .kt-opts-toggle:checked + .kt-opts-label .kt-opts-change { display: none; }
+.kt-tool-shell:not(.is-compact) .kt-opts-toggle:checked + .kt-opts-label .kt-opts-done { display: inline-flex; }
+.kt-tool-shell:not(.is-compact) .opt-grid:has(.kt-opts-toggle:checked) {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end;
+  column-gap: .85rem; row-gap: 1rem;
+}
+.kt-tool-shell:not(.is-compact).is-amazon .opt-grid:has(.kt-opts-toggle:checked) {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.kt-tool-shell:not(.is-compact) .opt-grid:has(.kt-opts-toggle:checked) .kt-opts-label { grid-column: 1 / 3; }
+.kt-tool-shell:not(.is-compact).is-amazon .opt-grid:has(.kt-opts-toggle:checked) .kt-opts-label { grid-column: 1 / 4; }
+.kt-tool-shell:not(.is-compact) .opt-grid:has(.kt-opts-toggle:checked) .q-powered {
+  grid-column: 3 / -1; grid-row: 1; margin: 0; align-self: center; justify-content: flex-end; white-space: nowrap;
+}
+.kt-tool-shell:not(.is-compact).is-amazon .opt-grid:has(.kt-opts-toggle:checked) .q-powered { grid-column: 4 / -1; }
+.kt-tool-shell:not(.is-compact) .kt-opts-toggle:checked ~ .kt-source-field { display: block; }
+.kt-tool-shell:not(.is-compact) .kt-opts-toggle:checked ~ .kt-opts-panel,
+.kt-tool-shell:not(.is-compact) .kt-opts-toggle:checked ~ .kt-opts-panel #amz-opts-host:not([hidden]),
+.kt-tool-shell:not(.is-compact) .kt-opts-toggle:checked ~ .kt-opts-panel .amz-opts { display: contents; }
+.kt-tool-shell:not(.is-compact) .q-powered {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start;
+  gap: .3rem .45rem; margin: 0; color: var(--muted); font-size: .8125rem; font-weight: 500; line-height: 1.3;
+}
+@media (min-width: 981px) {
+  .kt-tool-shell:not(.is-compact):not(:has(#kt-opts-toggle:checked)) .opt-grid {
+    flex-direction: row; align-items: center; justify-content: space-between; gap: .75rem 1.5rem;
+  }
+  .kt-tool-shell:not(.is-compact):not(:has(#kt-opts-toggle:checked)) .q-powered {
+    margin-left: auto; justify-content: flex-end; text-align: right;
+  }
+}
+.kt-next { display: flex; flex-wrap: wrap; justify-content: center; margin: .85rem auto 0; font-size: .8125rem; }
+.kt-next a { color: var(--slate); font-weight: 600; text-decoration: none; }
+.kt-next a + a::before { content: "·"; margin: 0 .55rem; color: var(--muted); font-weight: 400; }
+.ktd-honest-limits.is-quiet {
+  margin: .55rem auto 0; padding: 0; border: 0; background: transparent;
+  color: var(--muted); font-size: .8125rem;
+}
+.field-loading { display: none; }
+.tooltip-icon[data-tip] {
+  cursor: help; position: relative; border-bottom: 1px dotted #aaa;
+  display: inline-block; font-weight: 400; margin-left: .2rem;
+}
+.ktd-honest-limits {
+  max-width: 920px; margin: 0 auto .65rem; padding: .85rem 1rem;
+  border-radius: 12px; background: var(--paper); border: 1px solid var(--line-soft);
+  color: var(--ink-soft); font-size: .9375rem; line-height: 1.5; text-align: center;
+}
+.ktd-honest-limits a { color: var(--accent); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.ktd-honest-limits a:hover { color: var(--accent-deep); text-decoration: underline; }
+.ktd-tool-trust {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  gap: .35rem .55rem; max-width: 920px; margin: 0 auto 1.15rem; padding: 0 .5rem;
+  color: var(--muted); font-size: .8125rem; line-height: 1.4; text-align: center;
+}
+.ktd-tool-trust-sep { color: var(--line); }
+@media (max-width: 960px) {
+  html { scroll-behavior: auto; }
+  body { text-rendering: auto; }
+  .site-header {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: var(--paper);
+  }
+  .opt-grid { grid-template-columns: 1fr; }
+  .nav-shell > .nav-links,
+  .nav-shell > .nav-auth { display: none; }
+  .theme-toggle { margin-left: auto; }
+  .menu-toggle { display: inline-flex; }
+  .site-header.is-open .nav-shell > .nav-links {
+    display: flex; flex-direction: column; align-items: stretch;
+    position: absolute; left: 0; right: 0; top: 64px;
+    background: var(--surface); border-bottom: 1px solid var(--line);
+    padding: .75rem .75rem 1.25rem; gap: .15rem; z-index: 70;
+    max-height: calc(100dvh - 64px); overflow: auto;
+  }
+  .site-header.is-open .nav-shell > .nav-links .nav-auth-mobile {
+    display: flex !important; flex-direction: column; gap: .5rem;
+    padding: .75rem .5rem .25rem; margin-top: .35rem; border-top: 1px solid var(--line);
+  }
+  .k-row { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .q-input-row { grid-template-columns: 1fr; }
+  .q-shell .q-input-row .btn { width: 100%; }
+  .q-shell.kt-tool-shell .q-tool-head,
+  .q-tool-head { flex-direction: column; }
+  .amz-opts { grid-template-columns: 1fr; }
+  .kt-tool-shell #ktVersion { text-align: left; }
+}
+@media (max-width: 980px) {
+  .kt-tool-shell:not(.is-compact) .opt-grid:has(.kt-opts-toggle:checked),
+  .kt-tool-shell:not(.is-compact).is-amazon .opt-grid:has(.kt-opts-toggle:checked) { grid-template-columns: 1fr 1fr; }
+  .kt-tool-shell:not(.is-compact) .opt-grid:has(.kt-opts-toggle:checked) .kt-opts-label,
+  .kt-tool-shell:not(.is-compact).is-amazon .opt-grid:has(.kt-opts-toggle:checked) .kt-opts-label,
+  .kt-tool-shell:not(.is-compact) .opt-grid:has(.kt-opts-toggle:checked) .q-powered,
+  .kt-tool-shell:not(.is-compact).is-amazon .opt-grid:has(.kt-opts-toggle:checked) .q-powered {
+    grid-column: 1 / -1; white-space: normal; justify-content: flex-start;
+  }
+}
+@media (max-width: 560px) {
+  .kt-tool-shell:not(.is-compact) .k-row { flex-direction: column; align-items: stretch; }
+  .kt-tool-shell:not(.is-compact) .k-row .btn { width: 100%; }
+  .kt-tool-shell:not(.is-compact) .opt-grid:has(.kt-opts-toggle:checked),
+  .kt-tool-shell:not(.is-compact).is-amazon .opt-grid:has(.kt-opts-toggle:checked) { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+.kt-jobs { margin: 0 0 1rem; padding: 0 0 1rem; border-bottom: 1px solid var(--line); }
+.kt-jobs-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem .75rem; align-items: baseline; margin-bottom: .6rem; }
+.kt-jobs-label { font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.kt-jobs-pack { font-size: .8125rem; color: var(--slate); }
+.kt-jobs-pack strong { color: var(--accent-deep); }
+.kt-jobs-chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+.kt-job-chip { appearance: none; border: 1px solid var(--line); background: var(--paper); color: var(--ink-soft); border-radius: 999px; padding: .5rem .95rem; font: inherit; font-weight: 700; font-size: .8125rem; cursor: pointer; }
+.kt-job-chip.is-on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.kt-jobs-detail { margin-top: .75rem; }
+.kt-job-heading { display: block; font-size: 1.05rem; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+.kt-job-lede { margin: .25rem 0 .5rem; color: var(--slate); font-size: .9375rem; line-height: 1.5; }
+.kt-job-examples { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin: .35rem 0 .6rem; }
+.kt-job-examples-label { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.kt-job-examples-list { display: inline-flex; flex-wrap: wrap; gap: .4rem; }
+.kt-job-example { appearance: none; border: 1px solid var(--line); background: var(--surface); color: var(--accent-deep); border-radius: 999px; padding: .3rem .7rem; font: inherit; font-size: .8125rem; font-weight: 600; cursor: pointer; }
+.kt-job-pack-steps { margin: .5rem 0 0; padding-left: 1.15rem; color: var(--slate); font-size: .875rem; line-height: 1.55; }
+.kt-jobs-group[hidden], .kt-jobs[hidden] { display: none; }
+.kt-tool-notes.kt-paths { max-width: 1120px; margin: .35rem auto 1.75rem; text-align: left; }
+.kt-paths-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 1.1rem 1.15rem 1rem; }
+.kt-paths-block + .kt-paths-block { margin-top: 1.15rem; padding-top: 1.05rem; border-top: 1px solid var(--line-soft); }
+.kt-paths-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 1rem; margin-bottom: .65rem; }
+.kt-paths-head h2 { margin: 0; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; line-height: 1.3; color: var(--muted); }
+.kt-paths-head p { margin: 0; font-size: .8125rem; line-height: 1.4; color: var(--slate); }
+.kt-paths-jobs { display: grid; gap: .6rem; }
+.kt-paths-jobs.is-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.kt-paths-jobs.is-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.kt-paths-jobs.is-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.kt-path-job { display: flex; flex-direction: column; gap: .22rem; min-height: 100%; padding: .75rem .8rem .8rem; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); color: inherit; text-decoration: none; }
+.kt-path-kicker { display: inline-flex; align-items: center; gap: .35rem; font-size: .62rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; line-height: 1.2; color: var(--accent-deep); }
+.kt-path-job .kt-path-kicker::after { content: ""; width: .38rem; height: .38rem; border-top: 2px solid var(--accent); border-right: 2px solid var(--accent); transform: rotate(45deg); }
+.kt-path-job strong { font-size: .9rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; color: var(--ink); }
+.kt-path-blurb { font-size: .75rem; font-weight: 500; line-height: 1.4; color: var(--slate); }
+.kt-paths-guides { display: flex; flex-wrap: wrap; gap: .45rem; }
+.kt-paths-guides a { display: inline-flex; align-items: center; gap: .4rem; padding: .38rem .7rem .38rem .55rem; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink-soft); font-size: .8125rem; font-weight: 600; line-height: 1.3; text-decoration: none; }
+.kt-paths-guides .kt-path-kicker { padding-right: .35rem; border-right: 1px solid var(--line); }
+.kt-paths-meta { margin-top: 1.05rem; padding-top: .85rem; border-top: 1px solid var(--line-soft); text-align: center; }
+.kt-paths-meta p { margin: 0; color: var(--muted); font-size: .8125rem; line-height: 1.45; }
+.kt-paths-meta p + p { margin-top: .28rem; }
+.kt-paths-meta a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.kt-paths-trust { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem .45rem; }
+@media (max-width: 980px) {
+  .kt-paths-jobs.is-5, .kt-paths-jobs.is-4, .kt-paths-jobs.is-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kt-paths-jobs.is-5 > :last-child, .kt-paths-jobs.is-3 > :last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .kt-paths-head { flex-direction: column; align-items: flex-start; }
+  .kt-paths-jobs.is-5, .kt-paths-jobs.is-4, .kt-paths-jobs.is-3 { grid-template-columns: 1fr; }
+}
+</style>
+        <link rel="stylesheet" href="/css/ktd.css?v=7J1ZvmDTCDClDIyOK8KCuZbkONnsYEV7V2hfjvbKZ5I" media="print" onload="this.media='all'" />
+        <noscript><link rel="stylesheet" href="/css/ktd.css?v=7J1ZvmDTCDClDIyOK8KCuZbkONnsYEV7V2hfjvbKZ5I" /></noscript>
+    
+    <link rel="stylesheet" href="/css/kt.css?v=aDGrD0JmN9Dm2HNXf5xTLKrGvujz-3fv82GmTt9KMwY" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="/css/kt.css?v=aDGrD0JmN9Dm2HNXf5xTLKrGvujz-3fv82GmTt9KMwY" /></noscript>
+    <link rel="stylesheet" href="/css/kl-modal.css?v=KIAM5skkieJgeSaOkh1cMznVTvLN-oS472AgVPGvpAc" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="/css/kl-modal.css?v=KIAM5skkieJgeSaOkh1cMznVTvLN-oS472AgVPGvpAc" /></noscript>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.keywordtooldominator.com/#organization",
+          "name": "Keyword Tool Dominator",
+          "url": "https://www.keywordtooldominator.com",
+          "logo": "https://www.keywordtooldominator.com/images/keyword-tool-dominator.svg",
+          "foundingDate": "2010",
+          "description": "Keyword research platform for SEO and AEO. First dedicated Amazon autocomplete keyword tool (2012) and pioneer of autocomplete asterisk (*) wildcard mid-phrase discovery on Google, YouTube, and Bing. Amazon Keyword Tool supports 4 search modes. Serving Amazon sellers and SEO specialists since 2010 with 300,000+ registered users. Free tiers include daily searches with Popularity Score (not absolute search volume).",
+          "knowsAbout": [
+            "Live autocomplete keyword research",
+            "Wildcard mid-phrase keyword discovery",
+            "Amazon keyword research with 4 search modes",
+            "Answer Engine Optimization (AEO)",
+            "Question keyword research",
+            "Popularity Score instead of invented search volume",
+            "AI keyword expansion validated by live autocomplete",
+            "Keyword clustering for Video, Image, and Article prompts",
+            "Privacy-first browser-extension keyword research"
+          ],
+          "sameAs": [
+            "https://twitter.com/KTD_KeywordTool"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.keywordtooldominator.com/#website",
+          "name": "Keyword Tool Dominator",
+          "url": "https://www.keywordtooldominator.com",
+          "publisher": { "@id": "https://www.keywordtooldominator.com/#organization" }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="site-header">
+        <nav class="nav-shell" aria-label="Primary">
+    <a href="/" title="Keyword Tool Dominator" class="brand-lockup">
+        <span class="brand-wordmark">
+            <span class="brand-wordmark-top">Keyword Tool</span>
+            <span class="brand-wordmark-bottom">Dominator</span>
+        </span>
+    </a>
+    <ul id="nav-menu-links" class="nav-links menu-items">
+        <li class="has-mega">
+            <button type="button" id="kt-menu" class="dropdown-toggle" aria-expanded="false" aria-controls="nav-kts">
+                Tools <span class="caret" aria-hidden="true"></span>
+            </button>
+            <div id="nav-kts" class="mega dropdown-menu" hidden>
+                <aside class="mega-featured featured">
+                    <span class="badge-aeo">Amazon sellers</span>
+                    <strong>Find keywords, then fit the backend</strong>
+                    <p>Shopper phrases for titles and bullets. Trim backend search terms to the 249 byte limit.</p>
+                    <a href="/amazon-keyword-tool" title="Amazon Keyword Tool">Amazon Keyword Tool</a>
+                </aside>
+
+                <div class="mega-main">
+                    <div class="mega-cols">
+                        <section class="mega-group" aria-labelledby="mega-amazon">
+                            <h3 id="mega-amazon">Amazon sellers</h3>
+                            <ul class="mega-list">
+                                <li>
+                                    <a href="/amazon-keyword-tool" title="Amazon Keyword Tool">
+                                        <span class="ic" aria-hidden="true">    <img src="/images/keyword-tools/amazon.png" alt="Amazon Keyword Tool" width="28" height="28" />
+</span>
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">Amazon Keyword Tool</span>
+                                            <span class="mega-link-desc">Titles, bullets, and backend terms</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/byte-counter" title="Byte counter for the 249 byte Amazon backend limit">
+                                        <span class="ic" aria-hidden="true">        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 12h8M12 8v8"/></svg>
+</span>
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">Byte counter</span>
+                                            <span class="mega-link-desc">Fit the 249-byte backend limit</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/product-keyword-tool" title="Product Keyword Tool">
+                                        <span class="ic" aria-hidden="true">    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M4 7h16v12H4z"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/></svg>
+</span>
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">Product keywords</span>
+                                            <span class="mega-link-desc">Phrases buyers use for products</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/longtail-keyword-tool" title="Long Tail Keyword Tool">
+                                        <span class="ic" aria-hidden="true">    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M4 19h16M7 16l3-8 3 5 2-3 2 6"/></svg>
+</span>
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">Long tail keywords</span>
+                                            <span class="mega-link-desc">Specific shopper phrases</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/preposition-keyword-tool" title="Preposition Keyword Tool">
+                                        <span class="ic" aria-hidden="true">    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M10 12h4"/><path d="M10.2 8.7a3 3 0 0 0-4.2 0l-1.2 1.2a3 3 0 0 0 0 4.2"/><path d="M13.8 15.3a3 3 0 0 0 4.2 0l1.2-1.2a3 3 0 0 0 0-4.2"/><path d="M8.8 15.3a3 3 0 0 0 4.2 0l2.2-2.2"/><path d="M15.2 8.7a3 3 0 0 0-4.2 0L8.8 10.9"/></svg>
+</span>
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">Preposition keywords</span>
+                                            <span class="mega-link-desc">For, with, and on modifiers</span>
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </section>
+
+                        <section class="mega-group" aria-labelledby="mega-search">
+                            <h3 id="mega-search">Search and answers</h3>
+                            <ul class="mega-list">
+                                <li>
+                                    <a href="/google-keyword-tool" title="Google Keyword Tool">
+                                        <span class="ic" aria-hidden="true">    <img src="/images/keyword-tools/google.png" alt="Google Keyword Tool" width="28" height="28" />
+</span>
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">Google</span>
+                                            <span class="mega-link-desc">Articles, pages, and ads</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/youtube-keyword-tool" title="YouTube Keyword Tool">
+                                        <span class="ic" aria-hidden="true">    <img src="/images/keyword-tools/youtube.png" alt="YouTube Keyword Tool" width="28" height="28" />
+</span>
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">YouTube</span>
+                                            <span class="mega-link-desc">Titles, tags, and descriptions</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/bing-keyword-tool" title="Bing Keyword Tool">
+                                        <span class="ic" aria-hidden="true">    <img src="/images/keyword-tools/bing.png" alt="Bing Keyword Tool" width="28" height="28" />
+</span>
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">Bing</span>
+                                            <span class="mega-link-desc">Search and Copilot answers</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/question-keyword-tool" title="Question Keyword Tool">
+                                        <span class="ic" aria-hidden="true">    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M6 5h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-4 3v-3H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M9.6 9.2a2.2 2.2 0 1 1 3.2 1.95c-.7.35-1 .7-1 1.55"/><path d="M12 15.25h.01"/></svg>
+</span>
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">Question keywords</span>
+                                            <span class="mega-link-desc">How, what, why for AI answers</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/comparison-keyword-tool" title="Comparison Keyword Tool">
+                                        <span class="ic" aria-hidden="true">    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M12 4v14"/><path d="M6 8h12"/><path d="M6 8 3.5 12h5L6 8z"/><path d="M18 8l-2.5 4h5L18 8z"/><path d="M8 20h8"/></svg>
+</span>
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">Comparison keywords</span>
+                                            <span class="mega-link-desc">Vs, or, better decision terms</span>
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <a class="mega-more" href="/keyword-research-tools">All research tools</a>
+                        </section>
+
+                        <section class="mega-group" aria-labelledby="mega-ai">
+                            <h3 id="mega-ai">AI tools</h3>
+                            <ul class="mega-list">
+                                <li>
+                                    <a href="/ai-keyword-dominator" title="AI Keyword Dominator">
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">AI Keyword Dominator</span>
+                                            <span class="mega-link-desc">Up to 14,430 keywords in less than 1 hour</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/ai-intents-keyword-tool" title="AI Intents Keyword Tool">
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">AI Intents Keyword Tool</span>
+                                            <span class="mega-link-desc">Up to 55,000+ keywords in little more than 3 hours</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/super-keyword-tool" title="Super Keyword Tool">
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">Super Keyword Tool</span>
+                                            <span class="mega-link-desc">Up to 125,000+ keywords in little more than 11 hours (Max)</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/keyword-clustering" title="Keyword Clustering">
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">Keyword Clustering</span>
+                                            <span class="mega-link-desc">Top scores or any 100 into Video, Image, Article prompts</span>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/ai-article-generator" title="AI Article Generator">
+                                        <span class="mega-link-text">
+                                            <span class="mega-link-title">AI Article Generator</span>
+                                            <span class="mega-link-desc">H1, H2, FAQ, meta, JSON-LD</span>
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <a class="mega-more" href="/ai-keyword-tools">All AI keyword tools</a>
+                        </section>
+                    </div>
+
+                    <div class="mega-foot">
+                        <div class="mega-foot-row">
+                            <span class="mega-foot-label">More marketplaces</span>
+                            <nav class="mega-foot-links" aria-label="More marketplaces">
+                                <a href="/ebay-keyword-tool" title="eBay Keyword Tool"><span class="ic" aria-hidden="true">    <img src="/images/keyword-tools/ebay.png" alt="eBay Keyword Tool" width="28" height="28" />
+</span>eBay</a>
+                                <a href="/walmart-keyword-tool" title="Walmart Keyword Tool"><span class="ic" aria-hidden="true">    <img src="/images/keyword-tools/walmart.png" alt="Walmart Keyword Tool" width="28" height="28" />
+</span>Walmart</a>
+                                <a href="/google-shopping-keyword-tool" title="Google Shopping Keyword Tool"><span class="ic" aria-hidden="true">    <img src="/images/keyword-tools/google-shopping.png" alt="Google Shopping Keyword Tool" width="28" height="28" />
+</span>Shopping</a>
+                                <a href="/home-depot-keyword-tool" title="Home Depot Keyword Tool"><span class="ic" aria-hidden="true">    <img src="/images/keyword-tools/home-depot.png" alt="Home Depot Keyword Tool" width="28" height="28" />
+</span>Home Depot</a>
+                                <a href="/keyword-tools" title="All keyword tools">All keyword tools</a>
+                            </nav>
+                        </div>
+                        <div class="mega-foot-row">
+                            <span class="mega-foot-label">Utilities</span>
+                            <nav class="mega-foot-links" aria-label="Keyword utilities">
+                                <a href="/keyword-density-checker" title="Keyword density checker">Density checker</a>
+                                <a href="/word-counter" title="Word counter">Word counter</a>
+                                <a href="/word-frequency-counter" title="Word frequency counter">Word frequency</a>
+                                <a href="/keyword-utilities" title="All keyword utilities">All utilities</a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </li>
+        <li>
+            <a href="/ai-keyword-tools" title="AI Keyword Tools for SEO and AEO">AI</a>
+        </li>
+        <li>
+            <a href="/question-keyword-tool" title="Free Question Keyword Tool for AEO">AEO</a>
+        </li>
+        <li>
+            <a href="/pricing" title="Pricing Plans">Pricing</a>
+        </li>
+        <li class="menu-1-go">
+            <a href="/learn" title="Learn keyword research for SEO and AEO">Learn</a>
+        </li>
+        <li class="menu-1-go">
+            <a href="/contact">Contact</a>
+        </li>
+        <li class="nav-auth-mobile">
+            <a href="https://sso.keywordtooldominator.com/account/signin" class="btn-sign-in">Sign In</a>
+            <a href="https://sso.keywordtooldominator.com/account/signup" class="btn-sign-in">Sign Up</a>
+            <a href="/claim-ai-tokens" class="btn-sign-up">Claim 25 AI Tokens</a>
+        </li>
+    </ul>
+    <ul id="nav-auth" class="nav-auth menu-items-auth">
+        <li>
+            <a href="https://sso.keywordtooldominator.com/account/signin" title="Sign In" class="btn-sign-in">Sign In</a>
+        </li>
+        <li>
+            <a href="https://sso.keywordtooldominator.com/account/signup" title="Create free account" class="btn-sign-in">Sign Up</a>
+        </li>
+        <li>
+            <a href="/claim-ai-tokens" title="Claim 25 free AI Tokens when you sign up" class="btn-sign-up">Claim 25 AI Tokens</a>
+        </li>
+    </ul>
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Dark mode">
+        <svg class="theme-toggle-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 14.3A8.5 8.5 0 0 1 9.7 3 7.5 7.5 0 1 0 21 14.3z" />
+        </svg>
+        <svg class="theme-toggle-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2" />
+            <path d="M12 3.2v1.6M12 19.2v1.6M4.8 12H3.2M20.8 12h-1.6M6.1 6.1l1.1 1.1M16.8 16.8l1.1 1.1M17.9 6.1l-1.1 1.1M7.2 16.8l-1.1 1.1" />
+        </svg>
+    </button>
+    <button class="menu-toggle" id="m-menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu-links">
+        <svg class="menu-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path fill="currentColor" d="M4 6H20v2H4zm0 5H20v2H4zm0 5H20v2H4z" />
+        </svg>
+    </button>
+</nav>
+
+    </header>
+    <main id="main" tabindex="-1">
+        
+<div class="kt-page">
+    <section class="hero is-tool">
+        <div class="wrap kt-tool-intro">
+            <p class="eyebrow">Free YouTube keyword research</p>
+            <h1>YouTube Keyword Tool</h1>
+            <p class="lede">Use this YouTube keyword tool to find the YouTube keywords viewers type for titles, tags, descriptions, Shorts, and channel keywords.</p>
+        </div>
+    </section>
+    <section class="section-tight kt-tool-form" id="keyword-tool">
+        <div class="wrap">
+            <div class="q-shell kt-tool-shell">
+    <div class="q-tool-head">
+        <div id="ktLogo" class="kt-logo">
+            <i class="kt-logo-ic" aria-hidden="true">    <img src="/images/keyword-tools/youtube.png" alt="YouTube Keyword Tool" width="28" height="28" />
+</i>
+            <div class="kt-logo-text">
+                <strong>YouTube</strong>
+                <span>Keyword Tool</span>
+            </div>
+        </div>
+        <div id="ktVersion">
+            <div class="free"><span>Free</span></div>
+            <span id="searches">0 searches left</span>
+        </div>
+    </div>
+
+<form action="/keyword-tool/search" id="searchForm" method="post">        <div id="search-con">
+            <div class="k-row">
+                <div>
+                    <strong id="k-label">Enter a Keyword <span class="tooltip-icon" data-tip="Enter a keyword, any word or phrase. This keyword will be used to find the most searched keywords, viral and trending (HOT) keywords, and long-tail keywords.">?</span></strong>
+                    <input type="text" placeholder="e.g. how to prune tomatoes" name="k" id="k" maxlength="100" value="" autocomplete="off" aria-labelledby="k-label" />
+                </div>
+                <button type="submit" id="ktSearchButton" class="btn btn-accent" aria-label="Find keywords">Find keywords</button>
+            </div>
+        </div>
+        <div class="opt-grid" id="input-con-layout">
+            <input type="checkbox" id="kt-opts-toggle" class="kt-opts-toggle" />
+            <label for="kt-opts-toggle" class="kt-opts-label" tabindex="0" aria-expanded="false">
+                <span class="kt-opts-summary" id="kt-opts-summary">United States &#xB7; English</span>
+                <span class="kt-opts-change">Change</span>
+                <span class="kt-opts-done">Done</span>
+                <span class="kt-opts-short">Options</span>
+            </label>
+            <p class="q-powered" id="kt-powered"><span id="kt-meta-searches">0 searches left</span><span class="q-powered-sep" aria-hidden="true">·</span><span id="kt-powered-text">Live YouTube autocomplete</span></p>
+            <div class="opt-field kt-source-field">
+                <strong>Keyword Source <span class="tooltip-icon" data-tip="Choose a Keyword Source to find relevant keyword suggestions from a specific platform, such as Amazon for product keywords, or Google for search engine keywords, or YouTube for video keywords.">?</span></strong>
+                <select name="s" id="s" class="nselect" aria-label="Keyword source">
+                                <option value="amazon">Amazon</option>
+                                <option value="bing">Bing</option>
+                                <option value="ebay">eBay</option>
+                                <option value="google">Google</option>
+                                <option value="google shopping">Google Shopping</option>
+                                <option value="home depot">Home Depot</option>
+                                <option value="walmart">Walmart</option>
+                                <option value="youtube" selected="selected">YouTube</option>
+                </select>
+            </div>
+            <div class="kt-opts-panel" id="kt-opts-panel">
+                            <div class="opt-field">
+                                <strong>Country <span class="tooltip-icon" data-tip="Choose a Country to target keywords specific to that region or marketplace, ensuring relevance for your target audience.">?</span></strong>
+                                <select name="c" id="c" class="nselect" aria-label="Country" data-ie="Yes">
+                                            <option value="us" selected="selected">United States</option>
+                                            <option value="af">Afghanistan</option>
+                                            <option value="dz">Algeria</option>
+                                            <option value="ar">Argentina</option>
+                                            <option value="au">Australia</option>
+                                            <option value="bd">Bangladesh</option>
+                                            <option value="br">Brazil</option>
+                                            <option value="ca">Canada</option>
+                                            <option value="cl">Chile</option>
+                                            <option value="cn">China</option>
+                                            <option value="co">Colombia</option>
+                                            <option value="eg">Egypt</option>
+                                            <option value="et">Ethiopia</option>
+                                            <option value="fr">France</option>
+                                            <option value="de">Germany</option>
+                                            <option value="hk">Hong Kong</option>
+                                            <option value="in">India</option>
+                                            <option value="id">Indonesia</option>
+                                            <option value="iq">Iraq</option>
+                                            <option value="ie">Ireland</option>
+                                            <option value="it">Italy</option>
+                                            <option value="jm">Jamaica</option>
+                                            <option value="jp">Japan</option>
+                                            <option value="ke">Kenya</option>
+                                            <option value="my">Malaysia</option>
+                                            <option value="mx">Mexico</option>
+                                            <option value="ma">Morocco</option>
+                                            <option value="mm">Myanmar</option>
+                                            <option value="np">Nepal</option>
+                                            <option value="nl">Netherlands</option>
+                                            <option value="ng">Nigeria</option>
+                                            <option value="pk">Pakistan</option>
+                                            <option value="ph">Philippines</option>
+                                            <option value="pl">Poland</option>
+                                            <option value="pt">Portugal</option>
+                                            <option value="ro">Romania</option>
+                                            <option value="ru">Russian Federation</option>
+                                            <option value="sa">Saudi Arabia</option>
+                                            <option value="sg">Singapore</option>
+                                            <option value="za">South Africa</option>
+                                            <option value="kr">South Korea</option>
+                                            <option value="es">Spain</option>
+                                            <option value="lk">Sri Lanka</option>
+                                            <option value="sd">Sudan</option>
+                                            <option value="tw">Taiwan</option>
+                                            <option value="tz">Tanzania</option>
+                                            <option value="th">Thailand</option>
+                                            <option value="tr">Turkey</option>
+                                            <option value="ug">Uganda</option>
+                                            <option value="ua">Ukraine</option>
+                                            <option value="ae">United Arab Emirates</option>
+                                            <option value="uk">United Kingdom</option>
+                                            <option value="ve">Venezuela</option>
+                                            <option value="vn">Vietnam</option>
+                                </select>
+                                <div id="cloading" class="field-loading" aria-live="polite">Loading countries...</div>
+                            </div>
+
+                            <div class="opt-field">
+                                <strong>Language <span class="tooltip-icon" data-tip="Choose a Language to find keywords in the desired language, ensuring relevance for your target audience.">?</span></strong>
+                                <select name="l" id="l" class="nselect" aria-label="Language">
+                                            <option value="af">Afrikaans</option>
+                                            <option value="sq">Albanian</option>
+                                            <option value="sm">Amharic</option>
+                                            <option value="ar">Arabic</option>
+                                            <option value="az">Azerbaijani</option>
+                                            <option value="eu">Basque</option>
+                                            <option value="be">Belarusian</option>
+                                            <option value="bn">Bengali</option>
+                                            <option value="bh">Bihari</option>
+                                            <option value="bs">Bosnian</option>
+                                            <option value="bg">Bulgarian</option>
+                                            <option value="ca">Catalan</option>
+                                            <option value="zh-CN">Chinese (Simplified)</option>
+                                            <option value="zh-TW">Chinese (Traditional)</option>
+                                            <option value="hr">Croatian</option>
+                                            <option value="cs">Czech</option>
+                                            <option value="da">Danish</option>
+                                            <option value="nl">Dutch</option>
+                                            <option value="en" selected="selected">English</option>
+                                            <option value="eo">Esperanto</option>
+                                            <option value="et">Estonian</option>
+                                            <option value="fo">Faroese</option>
+                                            <option value="fi">Finnish</option>
+                                            <option value="fr">French</option>
+                                            <option value="fy">Frisian</option>
+                                            <option value="gl">Galician</option>
+                                            <option value="ka">Georgian</option>
+                                            <option value="de">German</option>
+                                            <option value="el">Greek</option>
+                                            <option value="gu">Gujarati</option>
+                                            <option value="iw">Hebrew</option>
+                                            <option value="hi">Hindi</option>
+                                            <option value="hu">Hungarian</option>
+                                            <option value="is">Icelandic</option>
+                                            <option value="id">Indonesian</option>
+                                            <option value="ia">Interlingua</option>
+                                            <option value="ga">Irish</option>
+                                            <option value="it">Italian</option>
+                                            <option value="ja">Japanese</option>
+                                            <option value="jw">Javanese</option>
+                                            <option value="kn">Kannada</option>
+                                            <option value="ko">Korean</option>
+                                            <option value="la">Latin</option>
+                                            <option value="lv">Latvian</option>
+                                            <option value="lt">Lithuanian</option>
+                                            <option value="mk">Macedonian</option>
+                                            <option value="ms">Malay</option>
+                                            <option value="ml">Malayam</option>
+                                            <option value="mt">Maltese</option>
+                                            <option value="mr">Marathi</option>
+                                            <option value="ne">Nepali</option>
+                                            <option value="no">Norwegian</option>
+                                            <option value="nn">Norwegian (Nynorsk)</option>
+                                            <option value="oc">Occitan</option>
+                                            <option value="fa">Persian</option>
+                                            <option value="pl">Polish</option>
+                                            <option value="pt-BR">Portuguese (Brazil)</option>
+                                            <option value="pt-PT">Portuguese (Portugal)</option>
+                                            <option value="pa">Punjabi</option>
+                                            <option value="ro">Romanian</option>
+                                            <option value="ru">Russian</option>
+                                            <option value="gd">Scots Gaelic</option>
+                                            <option value="sr">Serbian</option>
+                                            <option value="si">Sinhalese</option>
+                                            <option value="sk">Slovak</option>
+                                            <option value="sl">Slovenian</option>
+                                            <option value="es">Spanish</option>
+                                            <option value="su">Sudanese</option>
+                                            <option value="sw">Swahili</option>
+                                            <option value="sv">Swedish</option>
+                                            <option value="tl">Tagalog</option>
+                                            <option value="ta">Tamil</option>
+                                            <option value="te">Telugu</option>
+                                            <option value="th">Thai</option>
+                                            <option value="ti">Tigrinya</option>
+                                            <option value="tr">Turkish</option>
+                                            <option value="uk">Ukrainian</option>
+                                            <option value="ur">Urdu</option>
+                                            <option value="uz">Uzbek</option>
+                                            <option value="vi">Vietnamese</option>
+                                            <option value="cy">Welsh</option>
+                                            <option value="xh">Xhosa</option>
+                                            <option value="zu">Zulu</option>
+                                            <option value="Country"></option>
+                                </select>
+                                <div id="lloading" class="field-loading" aria-live="polite">Loading languages...</div>
+                            </div>
+
+                    <div id="amz-opts-host" hidden>
+                    </div>
+            </div>
+        </div>
+        
+<input name="__RequestVerificationToken" type="hidden" value="CfDJ8NpvJ-x2MmxDuMc60B5vWzpVe-5luMZK-eGRSH-CMb60ZXaEJBk9uomlK6EsRTyjXCvS7y7ExKQvmNwn7BpQF00imAz-Ptnj1bgw9-ObzLBOauBj-oIm5GTkWAOCcVyoEwN699ehbZTlQighX6pzOUs" /></form></div>
+
+        </div>
+    </section>
+
+<div class="aeo-results" id="keyword-results">
+    <section class="kl-con con">
+        <div class="kt-actions" style="position:relative;">
+    <div class="keywordCount-con">
+        <p id="keywordCountTxt">0</p>
+        <span>Keywords</span>
+    </div>
+    <button type="button" id="filter-count-con" onclick="resetFilters();return false;" title="Clear the keyword filter">
+        <span class="filter-applied">Filter Applied</span>
+        <span id="filter-count"></span>
+        <span class="filter-clear-x" aria-hidden="true"></span>
+    </button>
+    <div class="kl-actions">
+        <div class="flex">
+            <div class="kl-action-group" data-group="explore">
+                <a href="#" data-action="filter" class="kt-action-btn disabled" title="Show or Hide Keyword Filters"><i class="icon filter-icon"></i> Filter</a>
+                <a href="#" data-action="freq" class="kt-action-btn disabled" title="Show or Hide Keywords By Word Frequency"><i class="icon freq-icon"></i> Frequency</a>
+            </div>
+            <div class="kl-action-group" data-group="manage">
+                <a href="#" data-action="delete" class="kt-action-btn disabled" title="Select at least one keyword to delete"><i class="icon delete-icon"></i> Delete</a>
+                <a href="#" data-action="copy" class="kt-action-btn disabled" title="Copy keywords to the clipboard, one per line (selected keywords, or the whole list if none are selected)"><i class="icon copy-icon"></i> Copy</a>
+                <a href="#" data-action="export" class="kt-action-btn disabled" title="Export Keywords"><i class="icon export-icon"></i> Export</a>
+                <a href="#" data-action="save" class="kt-action-btn disabled" title="Save Keywords"><i class="icon save-icon"></i> Save</a>
+            </div>
+        </div>
+        <div class="exportOptions" hidden style="display:none;">
+            <ul class="dropdown-menu">
+                <li>
+                    <a href="#" data-o="csv" class="export-lnk">
+                        Comma Separated Values (.csv) file
+                    </a>
+                </li>
+                <li>
+                    <a href="#" data-o="excel" class="export-lnk">
+                        CSV for Excel (.csv) file
+                    </a>
+                </li>
+                <li>
+                    <a href="#" data-o="tsv" class="export-lnk">
+                        Tab Separated Values (.tsv) file
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+        <div id="keyword-summary-con" class="keyword-summary-con">
+    <div class="action-con">
+        <div>
+            <h3>Summary</h3>
+        </div>
+    </div>
+    <div class="kl-summary-kpis">
+        <div class="kl-summary-kpi">
+            <strong id="sumTotal">0</strong>
+            <span>Keywords</span>
+        </div>
+        <div class="kl-summary-kpi">
+            <strong id="sumHot">0</strong>
+            <span>Hot</span>
+        </div>
+        <div class="kl-summary-kpi">
+            <strong id="sumAvgScore">0</strong>
+            <span>Avg Score</span>
+        </div>
+        <div class="kl-summary-kpi">
+            <strong id="sumAvgAp">0</strong>
+            <span>Avg AP</span>
+        </div>
+        <div class="kl-summary-kpi">
+            <strong id="sumTopAp">0</strong>
+            <span>AP ≤ 3</span>
+        </div>
+        <div class="kl-summary-kpi kl-summary-diff">
+            <div class="kl-summary-diff-row">
+                <span class="sum-diff-low" title="Difficulty 1-4"><strong id="sumDiffLow">0</strong> Low</span>
+                <span class="sum-diff-med" title="Difficulty 5-7"><strong id="sumDiffMed">0</strong> Med</span>
+                <span class="sum-diff-high" title="Difficulty 8-10"><strong id="sumDiffHigh">0</strong> High</span>
+            </div>
+            <span>Difficulty</span>
+        </div>
+        <div class="kl-summary-kpi">
+            <strong id="sumSeeds">0</strong>
+            <span>Seeds</span>
+        </div>
+    </div>
+</div>
+
+        <div id="kl-filters" class="kl-panel" style="display:none;" hidden>
+    <div class="kl-panel-head">
+        <div class="kl-panel-titles">
+            <h3>Keyword Filters</h3>
+            <p class="kl-panel-sub">Narrow your keyword results with include, exclude, source, and score filters.</p>
+        </div>
+    </div>
+    <div class="kl-filter-list">
+        <div class="kl-filter">
+            <label for="fContain">Keyword Contains</label>
+            <div>
+                <input type="text" id="fContain" value="" maxlength="50" placeholder="All of: red, large">
+            </div>
+        </div>
+        <div class="kl-filter">
+            <label for="fNotContain">Keyword Does Not Contain</label>
+            <div>
+                <input type="text" id="fNotContain" value="" maxlength="50" placeholder="Any of: used, cheap">
+            </div>
+        </div>       
+        <div class="kl-filter">
+            <label>Word Count</label>
+            <div class="kl-filter-range">
+                <div class="kl-filter-range-item">
+                    <select id="fWordCountMin" aria-label="Word count minimum">
+                        <option value="" selected="selected">Min</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                    </select>
+                </div>
+                <div class="kl-filter-range-item">
+                    <select id="fWordCountMax" aria-label="Word count maximum">
+                        <option value="" selected="selected">Max</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div class="kl-filter">
+            <label for="fSeedContain">Seed Keyword Contains</label>
+            <div>
+                <input type="text" id="fSeedContain" value="" maxlength="50" placeholder="Seed keyword">
+            </div>
+        </div>
+        <div class="kl-filter">
+            <label>Keyword Source</label>
+            <div>               
+                <select id="fSource">
+                    <option value="" selected="selected">All sources</option>
+                    <option value="amazon">Amazon</option>
+                    <option value="bing">Bing</option>
+                    <option value="ebay">eBay</option>
+                    <option value="google">Google</option>
+                    <option value="googleshopping">Google Shopping</option>
+                    <option value="homedepot">Home Depot</option>
+                    <option value="walmart">Walmart</option>
+                    <option value="youtube">YouTube</option>
+                </select>
+            </div>
+        </div>
+        <div class="kl-filter">
+            <label>Country</label>
+            <div>
+                <select id="fCountry">
+                    <option value="" selected="selected">All countries</option>
+                    <option value="us">United States</option>
+                </select>
+            </div>
+        </div>
+        <div class="kl-filter">
+            <label>Autocomplete Position (AP)</label>
+            <div class="kl-filter-range">
+                <div class="kl-filter-range-item">
+                    <select id="fAPCountMin" aria-label="Autocomplete position minimum">
+                        <option value="" selected="selected">Min</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                        <option value="13">13</option>
+                        <option value="14">14</option>
+                        <option value="15">15</option>
+                    </select>
+                </div>
+                <div class="kl-filter-range-item">
+                    <select id="fAPCountMax" aria-label="Autocomplete position maximum">
+                        <option value="" selected="selected">Max</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                        <option value="13">13</option>
+                        <option value="14">14</option>
+                        <option value="15">15</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="kl-filter">
+            <label>Difficulty <span class="kl-filter-hint">(1 low to 10 high)</span></label>
+            <div class="kl-filter-range">
+                <div class="kl-filter-range-item">
+                    <select id="fDiffCountMin" aria-label="Difficulty minimum">
+                        <option value="" selected="selected">Min</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                    </select>
+                </div>
+                <div class="kl-filter-range-item">
+                    <select id="fDiffCountMax" aria-label="Difficulty maximum">
+                        <option value="" selected="selected">Max</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                    </select>
+                </div>
+            </div>
+        </div>       
+        <div class="kl-filter">
+            <label>Hot Keywords Only</label>
+            <div>
+                <div class="hot-toggle">
+                    <input type="checkbox" id="chkHot" name="chkHot" value="yes">
+                    <label for="chkHot" data-on="YES" data-off="NO" class="hot-toggle-inner">
+                        <span class="hot-toggle-off">NO</span>
+                        <span class="hot-toggle-on">YES</span>
+                    </label>
+                </div>
+            </div>
+
+        </div>      
+         <div class="kl-filter">
+            <label>Score</label>
+            <div class="kl-filter-range">
+                <div class="kl-filter-range-item">
+                    <select id="fScoreMin" aria-label="Score minimum">
+                        <option value="" selected="selected">Min</option>
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                        <option value="13">13</option>
+                        <option value="14">14</option>
+                        <option value="15">15</option>
+                        <option value="16">16</option>
+                        <option value="17">17</option>
+                        <option value="18">18</option>
+                        <option value="19">19</option>
+                        <option value="20">20</option>
+                        <option value="21">21</option>
+                        <option value="22">22</option>
+                        <option value="23">23</option>
+                        <option value="24">24</option>
+                        <option value="25">25</option>
+                        <option value="26">26</option>
+                        <option value="27">27</option>
+                        <option value="28">28</option>
+                        <option value="29">29</option>
+                        <option value="30">30</option>
+                        <option value="31">31</option>
+                        <option value="32">32</option>
+                        <option value="33">33</option>
+                        <option value="34">34</option>
+                        <option value="35">35</option>
+                        <option value="36">36</option>
+                        <option value="37">37</option>
+                        <option value="38">38</option>
+                        <option value="39">39</option>
+                        <option value="40">40</option>
+                        <option value="41">41</option>
+                        <option value="42">42</option>
+                        <option value="43">43</option>
+                        <option value="44">44</option>
+                        <option value="45">45</option>
+                        <option value="46">46</option>
+                        <option value="47">47</option>
+                        <option value="48">48</option>
+                        <option value="49">49</option>
+                        <option value="50">50</option>
+                        <option value="51">51</option>
+                        <option value="52">52</option>
+                        <option value="53">53</option>
+                        <option value="54">54</option>
+                        <option value="55">55</option>
+                        <option value="56">56</option>
+                        <option value="57">57</option>
+                        <option value="58">58</option>
+                        <option value="59">59</option>
+                        <option value="60">60</option>
+                        <option value="61">61</option>
+                        <option value="62">62</option>
+                        <option value="63">63</option>
+                        <option value="64">64</option>
+                        <option value="65">65</option>
+                        <option value="66">66</option>
+                        <option value="67">67</option>
+                        <option value="68">68</option>
+                        <option value="69">69</option>
+                        <option value="70">70</option>
+                        <option value="71">71</option>
+                        <option value="72">72</option>
+                        <option value="73">73</option>
+                        <option value="74">74</option>
+                        <option value="75">75</option>
+                        <option value="76">76</option>
+                        <option value="77">77</option>
+                        <option value="78">78</option>
+                        <option value="79">79</option>
+                        <option value="80">80</option>
+                        <option value="81">81</option>
+                        <option value="82">82</option>
+                        <option value="83">83</option>
+                        <option value="84">84</option>
+                        <option value="85">85</option>
+                        <option value="86">86</option>
+                        <option value="87">87</option>
+                        <option value="88">88</option>
+                        <option value="89">89</option>
+                        <option value="90">90</option>
+                        <option value="91">91</option>
+                        <option value="92">92</option>
+                        <option value="93">93</option>
+                        <option value="94">94</option>
+                        <option value="95">95</option>
+                        <option value="96">96</option>
+                        <option value="97">97</option>
+                        <option value="98">98</option>
+                        <option value="99">99</option>
+                        <option value="100">100</option>
+
+                    </select>
+                </div>
+                <div class="kl-filter-range-item">
+                    <select id="fScoreMax" aria-label="Score maximum">
+                        <option value="" selected="selected">Max</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                        <option value="13">13</option>
+                        <option value="14">14</option>
+                        <option value="15">15</option>
+                        <option value="16">16</option>
+                        <option value="17">17</option>
+                        <option value="18">18</option>
+                        <option value="19">19</option>
+                        <option value="20">20</option>
+                        <option value="21">21</option>
+                        <option value="22">22</option>
+                        <option value="23">23</option>
+                        <option value="24">24</option>
+                        <option value="25">25</option>
+                        <option value="26">26</option>
+                        <option value="27">27</option>
+                        <option value="28">28</option>
+                        <option value="29">29</option>
+                        <option value="30">30</option>
+                        <option value="31">31</option>
+                        <option value="32">32</option>
+                        <option value="33">33</option>
+                        <option value="34">34</option>
+                        <option value="35">35</option>
+                        <option value="36">36</option>
+                        <option value="37">37</option>
+                        <option value="38">38</option>
+                        <option value="39">39</option>
+                        <option value="40">40</option>
+                        <option value="41">41</option>
+                        <option value="42">42</option>
+                        <option value="43">43</option>
+                        <option value="44">44</option>
+                        <option value="45">45</option>
+                        <option value="46">46</option>
+                        <option value="47">47</option>
+                        <option value="48">48</option>
+                        <option value="49">49</option>
+                        <option value="50">50</option>
+                        <option value="51">51</option>
+                        <option value="52">52</option>
+                        <option value="53">53</option>
+                        <option value="54">54</option>
+                        <option value="55">55</option>
+                        <option value="56">56</option>
+                        <option value="57">57</option>
+                        <option value="58">58</option>
+                        <option value="59">59</option>
+                        <option value="60">60</option>
+                        <option value="61">61</option>
+                        <option value="62">62</option>
+                        <option value="63">63</option>
+                        <option value="64">64</option>
+                        <option value="65">65</option>
+                        <option value="66">66</option>
+                        <option value="67">67</option>
+                        <option value="68">68</option>
+                        <option value="69">69</option>
+                        <option value="70">70</option>
+                        <option value="71">71</option>
+                        <option value="72">72</option>
+                        <option value="73">73</option>
+                        <option value="74">74</option>
+                        <option value="75">75</option>
+                        <option value="76">76</option>
+                        <option value="77">77</option>
+                        <option value="78">78</option>
+                        <option value="79">79</option>
+                        <option value="80">80</option>
+                        <option value="81">81</option>
+                        <option value="82">82</option>
+                        <option value="83">83</option>
+                        <option value="84">84</option>
+                        <option value="85">85</option>
+                        <option value="86">86</option>
+                        <option value="87">87</option>
+                        <option value="88">88</option>
+                        <option value="89">89</option>
+                        <option value="90">90</option>
+                        <option value="91">91</option>
+                        <option value="92">92</option>
+                        <option value="93">93</option>
+                        <option value="94">94</option>
+                        <option value="95">95</option>
+                        <option value="96">96</option>
+                        <option value="97">97</option>
+                        <option value="98">98</option>
+                        <option value="99">99</option>
+                        <option value="100">100</option>
+
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+
+    <div class="kl-panel-footer kl-panel-actions">
+        <a href="#kl-filters" id="btnCloseFilters" class="default-button close-ui">Cancel</a>
+        <a id="btnResetFilter" class="default-button" href="#">Reset</a>
+        <a id="btnFilter" class="red-button kl-panel-primary" href="#">Filter</a>
+    </div>
+</div>
+        <div style="display:none;" id="word-frequency-con" class="kl-panel" hidden>
+    <div class="kl-panel-head">
+        <div class="kl-panel-titles">
+            <h3>Keywords By Word Frequency</h3>
+            <p class="kl-panel-sub">Identify words that appear often in this list and uncover trending topics by frequency.</p>
+        </div>
+    </div>
+    <div class="wfc-results-panel">
+        <h3>Word Frequency Results</h3>
+        <div class="word-tabs">
+            <ul class="word-tab-list">
+                <li class="word-tab-item active-tab" data-tab="tab1">1 Word</li>
+                <li class="word-tab-item" data-tab="tab2">2 Words</li>
+                <li class="word-tab-item" data-tab="tab3">3 Words</li>
+                <li class="word-tab-item" data-tab="tab4">4 Words</li>
+            </ul>
+
+            <div class="word-tab-content" id="wordTabs">
+                <input type="text" id="wordFilterInput" placeholder="Filter...">
+                <div class="word-tab-pane active-word-tab-pane" id="tab1">
+                    <h2>1 Word Frequencies</h2>
+                    <div class="wordCount-list">
+                        <div>
+                            <div class="wordCountHeader">
+                                <div class="word-row-h">
+                                    <div class="col-word">Word</div>
+                                    <div class="col-word">Frequency</div>
+                                    <div class="col-word">Coverage</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="freqWordlist-1" class="wordcountlistrows">
+                        </div>
+                    </div>
+                </div>
+                <div class="word-tab-pane" id="tab2">
+                    <h2>2 Word Frequencies</h2>
+                    <div class="wordCount-list">
+                        <div>
+                            <div class="wordCountHeader">
+                                <div class="word-row-h">
+                                    <div class="col-word">2 Words</div>
+                                    <div class="col-word">Frequency</div>
+                                    <div class="col-word">Coverage</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="freqWordlist-2" class="wordcountlistrows">
+                        </div>
+                    </div>
+                </div>
+                <div class="word-tab-pane" id="tab3">
+                    <h2>3 Word Frequencies</h2>
+                    <div class="wordCount-list">
+                        <div>
+                            <div class="wordCountHeader">
+                                <div class="word-row-h">
+                                    <div class="col-word">3 Words</div>
+                                    <div class="col-word">Frequency</div>
+                                    <div class="col-word">Coverage</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="freqWordlist-3" class="wordcountlistrows">
+                        </div>
+                    </div>
+                </div>
+                <div class="word-tab-pane" id="tab4">
+                    <h2>4 Word Frequencies</h2>
+                    <div class="wordCount-list">
+                        <div>
+                            <div class="wordCountHeader">
+                                <div class="word-row-h">
+                                    <div class="col-word">4 Words</div>
+                                    <div class="col-word">Frequency</div>
+                                    <div class="col-word">Coverage</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="freqWordlist-4" class="wordcountlistrows">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="kl-panel-footer kl-panel-actions">
+        <a href="#word-frequency-con" id="btnCloseFreq" class="default-button close-ui">Close</a>
+        <a href="#" data-action="freq-export" class="red-button kl-panel-primary kt-action-btn" title="Export Keyword Frequency">Export</a>
+    </div>
+</div>
+
+        <div id="kt-list-con">
+    <div id="kt-msg-con" style="display:none;" aria-live="polite">
+        <div id="kt-msg">
+        </div>
+        <div id="kt-msg-txt"></div>
+    </div>
+    <div class="kt-list-inner">
+        <div class="kt-list-header-con">
+            <div id="kl-header">
+                <div class="kl-col col-check">
+                    <input type="checkbox" disabled id="chkAll" aria-label="Check/Uncheck all Keywords" />
+                </div>
+                <div class="kl-col col-keyword">
+                    <a href="#" class="lnkSort">Keyword</a>
+                </div>
+                <div class="kl-col col-group">
+                    <a href="#" class="lnkSort">Seed Keyword <span class="tooltip-icon" data-tip="Seed Keyword is the initial search phrase used to generate the list of keyword suggestions. It acts as the starting point used to find relevant keywords.">?</span></a>
+                </div>
+                <div class="kl-col col-source">
+                    <a href="#" class="lnkSort">Source</a>
+                </div>
+                <div class="kl-col col-ctry">
+                    <a href="#" class="lnkSort">Country</a>
+                </div>
+                <div class="kl-col col-ap">
+                    <a href="#" class="lnkSort">AP <span class="tooltip-icon" data-tip="Autocomplete Position (AP) denotes the position of a keyword among 10-15 suggestions, ranked from 1 to 15. AP reflects both popularity and engagement, with lower values indicating higher search traffic and user interest.">?</span></a>
+                </div>
+                <div class="kl-col col-diff">
+                    <a href="#" class="lnkSort">Diff <span class="tooltip-icon" data-tip="Difficulty (Diff) is a numerical value displayed as Low, Medium, or High, which reflects the competition level for a keyword's Search Engine Rank Position (SERP). Diff accounts for factors such as Relevancy Score, AP value, and long tail score (word count).">?</span></a>
+                </div>
+                <div class="kl-col col-hot">
+                    <a href="#" class="lnkSort">Hot <span class="tooltip-icon" data-tip="Hot keywords are the most popular, most relevant, and highest trending terms for the seed keyword. Hot keywords with lower AP values are more popular than those with higher AP values.">?</span></a>
+                </div>
+                <div class="kl-col col-score">
+                    <a href="#" class="lnkSort desc">Score <span class="tooltip-icon" data-tip="Score reflects the relative popularity and engagement of a keyword within the generated group of keywords found for the seed keyword. A higher score indicates increased popularity and user engagement.">?</span></a>
+                </div>
+            </div>
+        </div>
+        <div id="kl-list">
+            <div id="no-keywords" class="kl-empty">
+                <p>Enter a seed. Get a scored list.</p>
+            </div>
+<form action="/keyword-tool/managekeywords" id="keywordsForm" method="post" name="keywordsForm">                <div id="kl-keywords">
+                </div>
+<input id="jsq" name="jsq" type="hidden" value="" /><input id="o" name="o" type="hidden" value="" /><input id="t" name="t" type="hidden" value="" /><input id="kn" name="kn" type="hidden" value="" /><input id="ku" name="ku" type="hidden" value="" /><input name="__RequestVerificationToken" type="hidden" value="CfDJ8NpvJ-x2MmxDuMc60B5vWzpVe-5luMZK-eGRSH-CMb60ZXaEJBk9uomlK6EsRTyjXCvS7y7ExKQvmNwn7BpQF00imAz-Ptnj1bgw9-ObzLBOauBj-oIm5GTkWAOCcVyoEwN699ehbZTlQighX6pzOUs" /></form>        </div>
+        <div id="kl-list-status" class="kl-list-status" hidden>
+            <p class="kl-list-status-text" aria-live="polite"></p>
+            <div id="kt-post-result-ask" class="kt-post-result-ask" hidden>
+    <a href="https://sso.keywordtooldominator.com/account/signup"
+       class="kt-post-result-ask__signup js-ktd-pending-signup"
+       data-ktd-tool="youtube"
+       data-ktd-event="sign_up_click"
+       data-ke-location="post_result_soft_ask">Save this list &#xB7; claim 25 AI Tokens</a>
+        <a href="/pricing" class="kt-post-result-ask__secondary"
+           data-ktd-event="pricing_click"
+           data-ke-location="post_result_soft_ask">Need more searches? See one-time plans</a>
+</div>
+
+        </div>
+    </div>
+</div>
+
+    </section>
+</div>
+
+<section class="kt-tool-notes">
+        <p class="ktd-honest-limits is-quiet">
+        Popularity Score and Hot Keywords compare phrases in your list, not monthly search volume.
+        <a href="/faq#popularity-score">How scoring works</a>
+    </p>
+
+    <p class="ktd-tool-trust" aria-label="Trust signals">
+    <span>Trusted since 2010</span>
+    <span class="ktd-tool-trust-sep" aria-hidden="true">·</span>
+    <span>300,000+ users</span>
+    <span class="ktd-tool-trust-sep" aria-hidden="true">·</span>
+    <span>No card required</span>
+</p>
+
+</section>
+    <p class="ktd-tool-byline">
+    Developed by the <a href="/about-the-founder">Keyword Tool Dominator founder</a>
+    <span class="ktd-tool-byline-meta"> · SEO practitioner since the AltaVista era · Shipping since 2010 &#xB7; Updated November 2, 2026</span>
+</p>
+<p class="ktd-tool-byline-note">
+    Practitioner-built and still used for live autocomplete research. No invented search volume.
+</p>
+
+
+        <section class="section-tight">
+    <div class="wrap" style="max-width:760px;">
+        <h2 style="text-align:center;">Free YouTube keyword research tool</h2>
+        <p>
+            <strong>Answer:</strong> This free YouTube keyword tool shows the phrases viewers type into YouTube search.
+            Enter a seed, pick a country, then pull live autocomplete ideas.
+            Use Popularity Score and Hot Keywords to spot stronger phrases, then export for titles, tags, descriptions, and Shorts.
+        </p>
+        <p>
+            Creators use it for everyday YouTube keyword research, not recycled Google dumps.
+            Suggestions come from live YouTube autocomplete in 50+ countries.
+            Free: 2 searches per day, no signup, no credit card. Trusted by 300,000+ registered users since 2010.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="wrap">
+        <div class="aeo-spotlight">
+            <h2 class="aeo-spotlight-title-wide">Why YouTube keyword research matters</h2>
+            <p>
+                Viewers find videos through the words they type into YouTube search.
+                When your title and metadata match that language, YouTube can show your video in more relevant results.
+            </p>
+            <div class="aeo-grid">
+                <div class="aeo-card">
+                    <div class="ic" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9z"/></svg>
+                    </div>
+                    <strong>Titles &amp; thumbnails</strong>
+                    <p>Front-load clear, searchable phrasing viewers already use.</p>
+                </div>
+                <div class="aeo-card">
+                    <div class="ic" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+                    </div>
+                    <strong>Tags &amp; descriptions</strong>
+                    <p>Cover related topics without stuffing every variation.</p>
+                </div>
+                <div class="aeo-card">
+                    <div class="ic" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12"/><path d="m8 11 4 4 4-4"/><rect x="4" y="17" width="16" height="4" rx="1"/></svg>
+                    </div>
+                    <strong>Shorts &amp; Hot Keywords</strong>
+                    <p>Harvest shorter phrases and spot rising terms in your list.</p>
+                </div>
+            </div>
+            <div style="margin-top:1.5rem;">
+                <a class="btn btn-accent" href="https://sso.keywordtooldominator.com/account/signup">Unlock full YouTube research</a>
+                <a class="btn btn-ghost" href="/pricing" style="margin-left:.5rem;color:#fff;border-color:rgba(255,255,255,.35);">View plans</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-tight">
+    <div class="wrap">
+        <h2 style="text-align:center; margin-bottom:.35rem;">How to find YouTube keywords (keyword search, generator, explorer)</h2>
+        <p class="kt-seo-lead">Three steps from seed to export. The same YouTube keyword search works whether you think of it as a generator, a finder, or an explorer.</p>
+        <div class="feature-icons">
+            <div class="feature-icon-card">
+                <div class="ic" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+                </div>
+                <strong>1. Pick country</strong>
+                <p>Choose country (and language when available) so suggestions match your audience.</p>
+            </div>
+            <div class="feature-icon-card">
+                <div class="ic" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6"/><path d="m20 20-3.5-3.5"/></svg>
+                </div>
+                <strong>2. Search a seed</strong>
+                <p>Enter a topic seed or wildcard (for example <code>best * workout</code>), then search.</p>
+            </div>
+            <div class="feature-icon-card">
+                <div class="ic" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19h16M7 16l3-8 3 5 2-3 2 6"/></svg>
+                </div>
+                <strong>3. Filter &amp; export</strong>
+                <p>Sort by score and Hot Keywords, then export winners for titles and tags.</p>
+            </div>
+        </div>
+        <p class="kt-seo-note">
+            Sort high-score and Hot phrases first. Free tier: 2 searches per day for this keyword source.
+        </p>
+    </div>
+</section>
+
+<section class="section-tight">
+    <div class="wrap" style="max-width:760px;">
+        <h2 style="text-align:center;">YouTube keyword generator, planner, finder, explorer: one tool</h2>
+        <p>
+            People search for a YouTube keyword generator, a YouTube keyword planner, a keyword finder, or a keyword explorer.
+            These are the same job: turn one topic into a list of phrases viewers already type.
+            This tool does that from live YouTube autocomplete instead of a fixed database, so the list reflects what YouTube suggests today in the country you choose.
+        </p>
+        <ul class="kt-seo-list">
+            <li><strong>Generator</strong> - one seed returns hundreds of related phrases; add an asterisk (<code>best * workout</code>) to fill in the middle of a phrase.</li>
+            <li><strong>Planner</strong> - export CSV/TSV and plan a month of titles from one session.</li>
+            <li><strong>Finder / explorer</strong> - drill into any result by using it as a new seed to explore deeper longtails.</li>
+            <li><strong>Checker</strong> - confirm which autocomplete phrases exist for a topic and compare them by Popularity Score. It checks autocomplete presence, not where your video ranks.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="section-tight">
+    <div class="wrap" style="max-width:760px;">
+        <h2 style="text-align:center;">Best keywords for YouTube: how to choose</h2>
+        <ul class="kt-seo-list">
+            <li><strong>Relevance first</strong> - the phrase must match what the video is about.</li>
+            <li><strong>Viewer language</strong> - prefer real YouTube search terms over internal titles.</li>
+            <li><strong>Specific beats vague</strong> - multi-word niche phrases often rank cleaner than one broad word.</li>
+            <li><strong>Compare inside your list</strong> - use Popularity Score and Hot Keywords to rank options you already found.</li>
+        </ul>
+        <p>
+            The best keywords for YouTube videos are usually specific phrases a new channel can realistically show up for, not the broadest head term in the niche.
+            Built for video SEO, not recycled Google lists. YouTube suggestions often differ from Google, so research here when optimizing for YouTube search and browse.
+        </p>
+    </div>
+</section>
+
+<section class="section-tight">
+    <div class="wrap">
+        <h2 style="text-align:center; margin-bottom:.35rem;">How to use keywords on your videos</h2>
+        <p class="kt-seo-lead">Put the right phrases in the right places.</p>
+        <div class="feature-icons">
+            <div class="feature-icon-card">
+                <div class="ic" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v12H4z"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/></svg>
+                </div>
+                <strong>Title</strong>
+                <p>Place the strongest phrase where viewers can read it in search and suggested videos.</p>
+            </div>
+            <div class="feature-icon-card">
+                <div class="ic" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+                </div>
+                <strong>Description</strong>
+                <p>Support related phrases naturally in the first lines without stuffing every variation.</p>
+            </div>
+            <div class="feature-icon-card">
+                <div class="ic" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg>
+                </div>
+                <strong>Tags</strong>
+                <p>Add leftover relevant phrases as tags. Skip repeats already used in the title.</p>
+            </div>
+        </div>
+        <p class="kt-seo-note">
+            Guides:
+            <a href="/learn/youtube/how-to-do-youtube-keyword-research">How to do YouTube keyword research</a> ·
+            <a href="/learn/youtube/how-to-add-keywords-to-youtube-videos-and-channels">How to add keywords to YouTube videos</a> ·
+            <a href="/learn/youtube/youtube-tags-vs-keywords">YouTube tags vs keywords</a> ·
+            <a href="/learn/youtube/seo">YouTube SEO guide</a>
+        </p>
+    </div>
+</section>
+
+<section class="section-tight">
+    <div class="wrap" style="max-width:760px;">
+        <h2 style="text-align:center;">YouTube channel keywords</h2>
+        <p>
+            Channel keywords are a separate field from video tags. You set them in YouTube Studio under Settings, then Channel, then Basic info, as a comma separated list within a 500 character limit.
+            They describe what the whole channel is about, so pick 5 to 10 niche phrases you publish on every week rather than every video topic.
+        </p>
+        <p>
+            To build a channel keywords list, run your niche seed here, then keep the phrases with the strongest Popularity Score that describe the channel as a whole.
+            Want to check another channel's keywords? Open the channel page, view the page source, and search for "keywords".
+            Full walkthrough with example lists by niche: <a href="/learn/youtube/how-to-add-keywords-to-youtube-videos-and-channels">YouTube channel keywords: list, checker, and how to add them</a>.
+        </p>
+    </div>
+</section>
+
+<section class="section-tight">
+    <div class="wrap" style="max-width:760px;">
+        <h2 style="text-align:center;">YouTube Shorts keywords</h2>
+        <p>
+            Keywords for YouTube Shorts follow the same rules as long form, with one difference: shorter, punchier phrases work better because Shorts titles are read fast on a phone.
+            Run your topic here, then sort for short, high-score phrases and Hot Keywords for the Shorts title and the first line of the description.
+        </p>
+        <ul class="kt-seo-list">
+            <li><strong>Add "shorts" as a modifier</strong> - try <code>your topic shorts</code> or <code>* shorts</code> to see what viewers pair with the format.</li>
+            <li><strong>Hashtags</strong> - reuse the top 2 or 3 phrases as hashtags in the description, including #shorts.</li>
+            <li><strong>Trending angles</strong> - see <a href="/learn/youtube/trending-and-viral-youtube-keywords">trending and viral keywords for YouTube Shorts</a>.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="section-tight">
+    <div class="wrap" style="max-width:760px;">
+        <h2 style="text-align:center;">YouTube search volume: what we show instead</h2>
+        <p>
+            Absolute YouTube search volume figures are not published by YouTube, and autocomplete does not include them.
+            We do not invent monthly counts. If you need a YouTube keyword volume checker, what you can realistically get is a relative measure, and that is what Popularity Score provides.
+        </p>
+        <ul class="kt-seo-list">
+            <li><strong>Popularity Score (0-100)</strong> - compare phrases inside your current result set.</li>
+            <li><strong>Hot Keywords</strong> - flag rising terms in that same list.</li>
+            <li><strong>Wildcard (*)</strong> - mid-phrase discovery (for example <code>best * workout</code>).</li>
+            <li><strong>Free tier: 2 searches per day for this keyword source</strong> - upgrade when you need higher limits or saved lists.</li>
+        </ul>
+
+        <h3 style="margin-top:1.75rem;">Why does KTD use Popularity Score instead of search volume?</h3>
+        <p>
+            Historical volume numbers are often stale estimates, not a live read of what viewers are typing today.
+            KTD uses Popularity Score and Hot Keywords from YouTube autocomplete so you prioritize current suggest demand.
+        </p>
+        <p>
+            The tool does not track rankings or estimate keyword difficulty. To check where a video ranks for a phrase, search it on YouTube in a private window.
+        </p>
+        <p>
+            More detail: <a href="/faq#popularity-score">Why KTD uses Popularity Score instead of search volume</a>.
+            Pair with the <a href="/question-keyword-tool">Question Keyword Tool</a> when scripting FAQ-style videos for AEO.
+        </p>
+    </div>
+</section>
+
+<section class="section-tight">
+    <div class="wrap" style="max-width:760px;">
+        <h2 style="text-align:center;">Best practices</h2>
+        <ul class="kt-seo-list">
+            <li>Write for viewers first; clear, relevant copy beats stuffing.</li>
+            <li>Do not stuff every variation into the title.</li>
+            <li>Use tags for leftover phrases, and skip competitor brand stuffing.</li>
+            <li>Re-check research when seasons, niches, or formats (Long vs Shorts) change.</li>
+            <li>Switch country in the tool so localized autocomplete matches your audience.</li>
+            <li>Re-run seeds before publishing to check that the phrase still appears in autocomplete.</li>
+        </ul>
+        <p>
+            More help:
+            <a href="/learn/youtube">YouTube keyword research hub</a> ·
+            <a href="/learn/keyword-tools/youtube">How to use this tool</a> ·
+            <a href="/learn/youtube/trending-and-viral-youtube-keywords">Trending and viral YouTube keywords</a>
+        </p>
+    </div>
+</section>
+
+<section class="section-tight">
+    <div class="wrap kt-seo-cta">
+        <p>
+            <strong>Next step:</strong> Run free research in the tool above.
+            Then create a free account to save lists and raise daily limits, or compare lifetime plans when you outgrow the free tier.
+        </p>
+        <a class="btn btn-accent" href="https://sso.keywordtooldominator.com/account/signup">Sign up for free</a>
+        <a class="btn btn-ghost" href="/pricing" style="margin-left:.5rem;">View plans</a>
+    </div>
+</section>
+
+    <section class="section-tight ktd-trust-heritage" aria-labelledby="ktd-trust-heritage-heading">
+    <div class="wrap">        
+        <p class="eyebrow">Why researchers trust KTD</p>
+        <h2 id="ktd-trust-heritage-heading">YouTube keyword research practitioners have trusted since 2010</h2>
+        <div class="hero-meta-chips ktd-trust-badges" aria-label="KTD milestones">
+            <span class="hero-meta-chip">First Amazon keyword tool, 2012</span>
+            <span class="hero-meta-chip">300,000+ users since 2010</span>
+        </div>
+        <p class="lede">Keyword Tool Dominator has served YouTube creators, SEO specialists, and content teams since 2010 with over <strong>300,000+</strong> registered users. It began as a practitioner-built tool for real SEO and video research, and it still ships the same core promise: live autocomplete data you can act on.</p>
+        <div class="ktd-trust-grid">
+            <article class="ktd-trust-card">
+                <strong>Live YouTube autocomplete research</strong>
+                <p>Research live YouTube autocomplete across 50+ countries so titles, tags, and Shorts match what viewers type right now - including mid-phrase wildcards pioneered for autocomplete research.</p>
+            </article>
+                <article class="ktd-trust-card">
+                    <strong>Wildcard autocomplete pioneer</strong>
+                    <p>
+                        First autocomplete keyword tool to popularize the asterisk (*) wildcard on Google, YouTube, and Bing so you can discover what sits in the middle of a query -
+                        for example <code>what * cars</code>, <code>best * headphones</code>, or <code>how to * seo</code>.
+                    </p>
+                </article>
+            <article class="ktd-trust-card">
+                <strong>SEO roots before Google dominated</strong>
+                <p>
+                    Built by a practitioner active in SEO since the AltaVista era, before Google defined modern search, who still uses these tools for research.
+                    <a href="/about-the-founder">About the founder</a>.
+                </p>
+            </article>
+            <article class="ktd-trust-card">
+                <strong>Transparent metrics</strong>
+                <p>We show Popularity Score and Hot Keywords relative to your results - not invented absolute monthly volume. Free tiers state daily limits clearly.</p>
+            </article>
+        </div>
+            <div class="ktd-wildcard-callout">
+                <p class="eyebrow">Wildcard tip</p>
+                <p>
+                    On Google, YouTube, or Bing, place <strong>*</strong> where you want autocomplete to fill the blank:
+                    <code>what * cars</code> surfaces mid-phrase ideas competitors miss with plain seeds.
+                    <a href="/faq#wildcard">See wildcard examples in the FAQ</a>.
+                </p>
+            </div>
+    </div>   
+</section>
+
+    <section class="section-tight" id="faq">
+        <div class="wrap ktd-tool-faq">
+            <h2>Frequently asked questions</h2>
+            <h3>Is this YouTube keyword tool free?</h3>
+            <p>Yes. You get 2 free searches per day for this keyword source with no signup. Create a free account or upgrade for higher limits and saved lists.</p>
+            <h3>Is this a YouTube keyword generator, and can I find keywords for YouTube Shorts?</h3>
+            <p>Yes. Live YouTube autocomplete works like a keyword generator for long-form videos and Shorts. Enter a seed (or a wildcard like best * workout), then sort by Popularity Score and Hot Keywords for Shorts titles, tags, and descriptions.</p>
+            <h3>Do you show YouTube search volume?</h3>
+            <p>No absolute YouTube search volume, because YouTube does not publish it. Popularity Score (0 to 100) and Hot Keywords rank phrases inside your current list, which is how you spot trending and viral-leaning keywords in your niche.</p>
+            <h3>How do I find and add YouTube channel keywords?</h3>
+            <p>Research your niche here, pick 5 to 10 phrases that describe the channel, then paste them into YouTube Studio under Settings, Channel, Basic info, Keywords (500 character limit). For each video, put the strongest phrase in the title, support related ideas in the description, and add leftovers as tags.</p>
+            <h3>Is this a YouTube keyword planner, finder, or checker?</h3>
+            <p>All three in practice: it finds live autocomplete keywords, checks whether a phrase is suggested in your country, and helps plan titles. It does not track rankings. Export CSV, CSV for Excel, or TSV; the free tier is 2 searches per day.</p>
+            <h3>How many free searches do I get, and do I need an account?</h3>
+            <p>You get 2 free searches per day for this keyword source with no signup and no credit card. A free account raises limits and unlocks saved lists; one-time plans raise them further.</p>
+            <h3>Can I reuse keywords from another platform here?</h3>
+            <p>Re-research the same seed on this platform instead of copying a list across. Each platform has its own autocomplete, so the phrasing, order, and Popularity Score differ by source, country, and language.</p>
+        </div>
+    </section>
+    <section class="section-tight" id="ai-keyword-tools-cta">
+    <div class="wrap">
+        <p class="eyebrow"><span class="ai-suite-new">New</span> AI Keyword Tools</p>
+        <h2>From one seed to scored keyword maps</h2>
+        <p class="lede">Dominator: up to 14,430 keywords in less than 1 hour. AI Intents: up to 55,000+ in little more than 3 hours. Super Keyword: up to 125,000+ in little more than 11 hours. Then cluster top scores or any 100 keywords into Video, Image, and Article prompts.</p>
+
+        <div class="research-group-card is-premier" style="margin-top:1.25rem;">
+            <div class="research-group-head">
+                <p class="research-group-label">Premier suite</p>
+                <p class="research-group-copy">Long-running AI jobs. Real-world scored suggestions. Clusters for Video, Image, and Article prompts.</p>
+            </div>
+            <div class="research-grid research-grid-modes">
+                <a class="research-card" href="/ai-keyword-dominator" title="AI Keyword Dominator">
+                    <span class="research-card-title">AI Keyword Dominator</span>
+                    <span class="research-card-meta">One seed (idea, product, service, any topic). AI + Autocomplete + KTD expansion. Up to 14,430 keywords in less than 1 hour.</span>
+                    <span class="research-badge is-premier">Flagship</span>
+                </a>
+                <a class="research-card" href="/ai-intents-keyword-tool" title="AI Intents Keyword Tool">
+                    <span class="research-card-title">AI Intents</span>
+                    <span class="research-card-meta">AI + Autocomplete + Keyword Intents + KTD expansion. Up to 55,000+ keywords in little more than 3 hours.</span>
+                    <span class="research-badge is-tokens">AI Tokens</span>
+                </a>
+                <a class="research-card" href="/super-keyword-tool" title="Super Keyword Tool">
+                    <span class="research-card-title">Super Keyword Tool</span>
+                    <span class="research-card-meta">Hot Keyword Search + AI + Autocomplete + Keyword Intents + KTD expansion. Up to 125,000+ keywords in little more than 11 hours. Max plan.</span>
+                    <span class="research-badge is-max">Max</span>
+                </a>
+                <a class="research-card" href="/keyword-clustering" title="Keyword Clustering">
+                    <span class="research-card-title">Keyword Clustering</span>
+                    <span class="research-card-meta">Highest scoring keywords, or any 100, into clusters for Video, Image, and Article generation prompts.</span>
+                    <span class="research-badge is-tokens">AI Tokens</span>
+                </a>
+                <a class="research-card" href="/ai-article-generator" title="AI Article Generator">
+                    <span class="research-card-title">AI Article Generator</span>
+                    <span class="research-card-meta">Long-tail H1, H2s, FAQ, meta tags, and JSON-LD from a cluster or list.</span>
+                    <span class="research-badge is-tokens">AI Tokens</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="ai-tools-cta-foot">
+            <a class="btn-action" href="/ai-keyword-tools" title="AI Keyword Tools">Explore AI Keyword Tools</a>
+            <a class="btn-default" href="/pricing">See plans &amp; AI Tokens</a>
+        </div>
+    </div>
+</section>
+
+</div>
+
+<div id="overlay">
+    <div id="ui-msg">
+    <div id="ui-msg-title">
+        <div id="ui-msg-txt">Starting Keyword Search ...</div>
+    </div>
+    <div id="ui-search-progress-con">
+        <div id="ui-search-progress"></div>
+        <div id="ui-search-progress-percent">0.00%</div>
+    </div>
+    <div id="ui-msg-kc">0</div>
+    <div class="ui-msg-k">Keywords Found</div>
+    <div class="ui-msg-stop">
+        <a href="#" id="lnk-stop" class="red-button">Stop Keyword Search</a>
+    </div>
+    <div id="ui-tip">
+        <div id="ui-tip-title">Keyword tip</div>
+        <div id="ui-tip-msg">Target high-scoring HOT keywords to maximize your online presence.</div>
+    </div>
+</div>
+<div id="ui-msg-save" role="dialog" aria-modal="true" aria-labelledby="ui-msg-save-title">
+    <a href="#ui-msg-save" class="ui-msg-close close-ui close-save-diaglog" aria-label="Close">&times;</a>
+    <div id="saveDialog1">
+        <div class="ui-msg-h">
+            <p class="ui-msg-eyebrow">Save keywords</p>
+            <strong id="ui-msg-save-title">Sign up to save keywords</strong>
+            <p class="ui-msg-token-offer">Save this list · claim 25 AI Tokens</p>
+        </div>
+        <div class="ui-msg-b">
+           <div class="ui-storage-cta">
+    <div class="ui-storage-cta-title">Keyword storage</div>
+    <div class="ui-storage-cta-grid">
+        <div class="ui-storage-cta-col">
+            <div class="ui-storage-cta-label">Free</div>
+            <strong>2,500</strong>
+            <span class="ui-storage-cta-unit">keywords</span>
+            <span>2 keyword lists included</span>
+                <a href="https://sso.keywordtooldominator.com/account/signup" target="_blank" rel="noopener noreferrer">Sign up free</a>
+        </div>
+        <div class="ui-storage-cta-col ui-storage-cta-col--paid">
+            <div class="ui-storage-cta-label">Paid</div>
+            <ul class="ui-storage-cta-tiers">
+                <li><span>Plus</span> 200,000</li>
+                <li><span>Pro</span> 500,000</li>
+                <li><span>Max</span> 1,000,000</li>
+            </ul>
+            <span>Up to 200,000 per list</span>
+            <a href="/pricing" target="_blank" rel="noopener noreferrer">View pricing</a>
+        </div>
+    </div>
+</div>
+
+        </div>
+        <div class="ui-msg-actions">
+            <a href="#ui-msg-save" class="default-button close-ui">Cancel</a>
+            <a href="https://sso.keywordtooldominator.com/account/signup" class="red-button ui-msg-primary">Sign Up</a>
+        </div>
+    </div>
+</div>
+<div id="ui-msg-export" role="dialog" aria-modal="true" aria-labelledby="ui-msg-export-title">
+    <a href="#ui-msg-export" class="ui-msg-close close-ui" aria-label="Close">&times;</a>
+    <div class="ui-msg-h">
+        <strong id="ui-msg-export-title">Export Keywords</strong>
+        <p class="ui-msg-sub">Download as CSV, CSV for Excel, or TSV.</p>
+    </div>
+    <div class="ui-msg-b">
+        <div class="ui-msg-fields">
+            <div class="ui-msg-ins">
+                <label for="ddlExportOption">Keywords to export</label>
+                <select id="ddlExportOption" class="dOption">
+                    <option value="all" selected="selected">All</option>
+                    <option value="selected">Selected (checked)</option>
+                </select>
+            </div>
+            <div class="ui-msg-ins">
+                <label for="ddlExport">Export format</label>
+                <select id="ddlExport" class="dOption">
+                    <option value="csv">Comma Separated Values (.CSV)</option>
+                    <option value="csve">CSV for Excel (.CSV)</option>
+                    <option value="tsv">Tab Separated Values (.TSV)</option>
+                </select>
+            </div>
+        </div>
+        <div class="ui-storage-cta">
+    <div class="ui-storage-cta-title">Keyword storage</div>
+    <div class="ui-storage-cta-grid">
+        <div class="ui-storage-cta-col">
+            <div class="ui-storage-cta-label">Free</div>
+            <strong>2,500</strong>
+            <span class="ui-storage-cta-unit">keywords</span>
+            <span>2 keyword lists included</span>
+                <a href="https://sso.keywordtooldominator.com/account/signup" target="_blank" rel="noopener noreferrer">Sign up free</a>
+        </div>
+        <div class="ui-storage-cta-col ui-storage-cta-col--paid">
+            <div class="ui-storage-cta-label">Paid</div>
+            <ul class="ui-storage-cta-tiers">
+                <li><span>Plus</span> 200,000</li>
+                <li><span>Pro</span> 500,000</li>
+                <li><span>Max</span> 1,000,000</li>
+            </ul>
+            <span>Up to 200,000 per list</span>
+            <a href="/pricing" target="_blank" rel="noopener noreferrer">View pricing</a>
+        </div>
+    </div>
+</div>
+
+    </div>
+    <div class="ui-msg-actions">
+        <a href="#ui-msg-export" class="default-button close-ui">Cancel</a>
+        <a href="#" id="lnkExport" class="red-button ui-msg-primary">Export</a>
+    </div>
+</div>
+<div id="ui-msg-export-freq" role="dialog" aria-modal="true" aria-labelledby="ui-msg-export-freq-title">
+    <a href="#ui-msg-export-freq" class="ui-msg-close close-ui" aria-label="Close">&times;</a>
+    <div class="ui-msg-h">
+        <strong id="ui-msg-export-freq-title">Export by Word Frequency</strong>
+        <p class="ui-msg-sub">Download as CSV, CSV for Excel, or TSV.</p>
+    </div>
+    <div class="ui-msg-b">
+        <div class="ui-msg-fields">
+            <div class="ui-msg-ins">
+                <label for="ddlExportFreqOption">Keywords to export</label>
+                <select id="ddlExportFreqOption" class="dOption">
+                    <option value="all" selected="selected">All</option>
+                    <option value="selected">Selected (checked)</option>
+                </select>
+            </div>
+            <div class="ui-msg-ins">
+                <label for="ddlExportFreq">Export format</label>
+                <select id="ddlExportFreq" class="dOption">
+                    <option value="csv">Comma Separated Values (.CSV)</option>
+                    <option value="csve">CSV for Excel (.CSV)</option>
+                    <option value="tsv">Tab Separated Values (.TSV)</option>
+                </select>
+            </div>
+        </div>
+    </div>
+    <div class="ui-msg-actions">
+        <a href="#ui-msg-export-freq" class="default-button close-ui">Cancel</a>
+        <a href="#" id="lnkExportFreq" class="red-button ui-msg-primary">Export</a>
+    </div>
+</div>
+<div id="ui-msg-delete" role="dialog" aria-modal="true" aria-labelledby="ui-msg-delete-title">
+    <a href="#ui-msg-delete" class="ui-msg-close close-ui" aria-label="Close">&times;</a>
+    <div class="ui-msg-h">
+        <strong id="ui-msg-delete-title">Delete Keywords</strong>
+        <p class="ui-msg-sub">This removes them from the keyword list and cannot be undone.</p>
+    </div>
+    <div class="ui-msg-b">
+        <h2>Permanently delete <span id="ui-msg-dk-count">0</span> selected <span id="ui-msg-dk-noun">keywords</span>?</h2>
+    </div>
+    <div class="ui-msg-actions">
+        <a href="#ui-msg-delete" class="default-button close-ui">Cancel</a>
+        <a href="#ui-msg-delete" id="lnkDelete" class="red-button">Delete</a>
+    </div>
+</div>
+<div id="ui-msg-sign-in" role="dialog" aria-modal="true" aria-labelledby="ui-msg-sign-in-title">
+    <a href="#ui-msg-sign-in" class="ui-msg-close close-ui close-save-diaglog" aria-label="Close">&times;</a>
+    <div class="ui-msg-h">
+        <p class="ui-msg-eyebrow">Question Keyword Tool</p>
+        <strong id="ui-msg-sign-in-title">Sign in to continue</strong>
+        <p class="ui-msg-sub">Sign in to use the Question Keyword Tool for free.</p>
+    </div>
+    <div class="ui-msg-actions">
+        <a href="#ui-msg-sign-in" class="default-button close-ui">Cancel</a>
+        <a href="https://sso.keywordtooldominator.com/account/signin" title="Sign In" class="red-button ui-msg-primary">Sign In</a>
+    </div>
+</div>
+
+</div>
+<div id="noti-msg">
+    <div id="noti-con">
+        <div id="noti-type">
+        </div>
+        <div id="noti-msg-txt"></div>
+    </div>
+    <div id="noti-msg-time">
+        <div id="noti-msg-time-left"></div>
+    </div>
+</div>
+<div class="cta-overlay" role="dialog" aria-modal="true" aria-labelledby="cta-limit-title">
+    <div class="cta-cnt">
+        <div class="cta-cnt-inner">
+            <div class="cta">
+                <button type="button" class="cta-close" id="lnkCloseCta" aria-label="Close">&times;</button>
+
+                <header class="cta-msg">
+                    <p class="cta-eyebrow">Daily limit reached</p>
+                    <strong id="cta-limit-title">Keep researching YouTube keywords</strong>
+                    <p class="cta-limit-desc">This keyword tool allows 2 free searches per day per keyword source.</p>
+                </header>
+
+                <div class="cta-options">
+                    <article class="cta-option cta-option-free">
+                        <header class="cta-option-head">
+                            <span class="cta-option-ribbon cta-option-ribbon-spacer" aria-hidden="true">Best value</span>
+                            <span class="cta-option-label">Free account</span>
+                            <h3 class="cta-heading">Unlock 2 more YouTube searches today</h3>
+                            <p class="cta-option-pitch">Free account · no credit card · takes about a minute</p>
+                        </header>
+                        <a class="cta-btn cta-btn-secondary js-ktd-pending-signup"
+                           href="https://sso.keywordtooldominator.com/account/signup"
+                           data-ktd-tool="youtube"
+                           data-ktd-event="sign_up_click"
+                           data-ke-location="search_limit_cta">Create free account · keep researching</a>
+                        <div class="cta-option-body">
+                            <ul class="cta-benefits cta-benefits-free">
+                                <li>
+                                    <strong>2 more free searches today</strong>
+                                    <span>On this YouTube source</span>
+                                </li>
+                                <li>
+                                    <strong>25 AI Tokens included</strong>
+                                    <span>Enough for 5 AI Dominator searches</span>
+                                </li>
+                                <li>
+                                    <strong>Saved lists + CSV export</strong>
+                                    <span>Keep winners and ship them</span>
+                                </li>
+                            </ul>
+                            <p class="cta-footnote cta-ext-quiet">
+                                Dashboard live research uses the free Chrome or Edge extension (privacy-first, runs in your browser).
+                                Prefer the site tools first? <a href="/faq#free-vs-dashboard">Free site vs dashboard</a>
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cta-option cta-option-paid">
+                        <header class="cta-option-head">
+                            <span class="cta-option-ribbon">Best value</span>
+                            <span class="cta-option-label">Skip the wait · pay once</span>
+                            <h3 class="cta-heading">Skip the wait on YouTube</h3>
+                            <p class="cta-option-pitch">One-time payment. No subscription. Ever.</p>
+                        </header>
+                        <a class="cta-btn cta-btn-primary" href="/pricing"
+                           data-ktd-event="pricing_click" data-ke-location="search_limit_cta">View one-time pricing</a>
+                        <div class="cta-option-body">
+                            <ul class="cta-benefits">
+                                <li>
+                                    <strong>Higher daily search limits</strong>
+                                    <span>Plus, Pro, or unlimited with Max</span>
+                                </li>
+                                <li>
+                                    <strong>All platform keyword tools</strong>
+                                    <span>Amazon, Google, YouTube, Bing, eBay, and more</span>
+                                </li>
+                                <li>
+                                    <strong>AEO research tools</strong>
+                                    <span>Question, preposition, comparison, product, long-tail</span>
+                                </li>
+                                <li>
+                                    <strong>Hot Keywords and Keyword Score</strong>
+                                    <span>Spot opportunities faster with live data</span>
+                                </li>
+                                <li>
+                                    <strong>Pay once, keep access</strong>
+                                    <span>30 Days, 1 Year, or Lifetime · no monthly fees</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <p class="cta-footnote">Trusted since 2010 · 300,000+ registered users</p>
+                    </article>
+                </div>
+
+                <footer class="cta-signin">
+                    <p>Already have an account? <a href="https://sso.keywordtooldominator.com/account/signin" class="js-ktd-pending-signup" data-ktd-tool="youtube">Sign in</a></p>
+                </footer>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    (function () {
+        function setPendingTool(tool, keyword) {
+            if (typeof window.ktdSetPendingTool === 'function') {
+                window.ktdSetPendingTool(tool, keyword);
+                return;
+            }
+            try {
+                var parts = [];
+                if (tool) parts.push(String(tool).toLowerCase().replace(/\s+/g, '-'));
+                if (keyword) parts.push(encodeURIComponent(String(keyword).trim().slice(0, 100)));
+                if (!parts.length) return;
+                var value = parts.join('|');
+                var secure = location.protocol === 'https:' ? '; Secure' : '';
+                document.cookie = 'KTDPendingTool=' + value + '; path=/; domain=.keywordtooldominator.com; max-age=604800; SameSite=Lax' + secure;
+            } catch (e) { }
+        }
+
+        document.querySelectorAll('.js-ktd-pending-signup').forEach(function (el) {
+            el.addEventListener('click', function () {
+                var tool = el.getAttribute('data-ktd-tool') || '';
+                var keyword = '';
+                var kInput = document.getElementById('k');
+                if (kInput && kInput.value) keyword = kInput.value.trim();
+                setPendingTool(tool, keyword);
+            });
+        });
+    })();
+</script>
+
+
+    </main>
+    <footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <a href="/" title="Keyword Tool Dominator" class="brand-lockup">
+                <span class="brand-wordmark is-stacked">
+                    <span class="brand-wordmark-top">Keyword Tool</span>
+                    <span class="brand-wordmark-bottom">Dominator</span>
+                </span>
+            </a>
+            <p>SEO + AEO Keyword Research</p>
+            <p class="footer-trust-note">Serving Amazon sellers and SEO specialists since 2010 · 300,000+ users · Wildcard autocomplete pioneer (Google, YouTube &amp; Bing)</p>
+        </div>
+
+        <nav class="footer-content" aria-label="Footer">
+            <div class="footer-band footer-band-tools">
+                <div class="footer-section">
+                    <h2 class="footer-heading">AI Tools</h2>
+                    <ul>
+                        <li><a href="/ai-keyword-dominator" title="AI Keyword Dominator">AI Keyword Dominator</a></li>
+                        <li><a href="/ai-intents-keyword-tool" title="AI Intents Keyword Tool">AI Intents Keyword Tool</a></li>
+                        <li><a href="/super-keyword-tool" title="Super Keyword Tool">Super Keyword Tool</a></li>
+                        <li><a href="/keyword-clustering" title="Keyword Clustering">Keyword Clustering</a></li>
+                        <li><a href="/ai-article-generator" title="AI Article Generator">AI Article Generator</a></li>
+                    </ul>
+                    <a class="footer-more" href="/ai-keyword-tools">All AI keyword tools</a>
+                </div>
+
+                <div class="footer-section">
+                    <h2 class="footer-heading">AEO Research</h2>
+                    <ul>
+                        <li><a href="/question-keyword-tool" title="Question Keyword Tool for AEO">Question keywords</a></li>
+                        <li><a href="/comparison-keyword-tool" title="Comparison Keyword Tool">Comparison keywords</a></li>
+                        <li><a href="/preposition-keyword-tool" title="Preposition Keyword Tool">Preposition keywords</a></li>
+                        <li><a href="/longtail-keyword-tool" title="Longtail Keyword Tool">Longtail keywords</a></li>
+                        <li><a href="/product-keyword-tool" title="Product Keyword Tool">Product keywords</a></li>
+                    </ul>
+                    <a class="footer-more" href="/keyword-research-tools">All research tools</a>
+                </div>
+
+                <div class="footer-section footer-section-platforms">
+                    <h2 class="footer-heading">Keyword Tools</h2>
+                    <ul>
+                        <li><a href="/amazon-keyword-tool" title="Amazon Keyword Tool">Amazon</a></li>
+                        <li><a href="/google-keyword-tool" title="Google Keyword Tool">Google</a></li>
+                        <li><a href="/youtube-keyword-tool" title="YouTube Keyword Tool">YouTube</a></li>
+                        <li><a href="/bing-keyword-tool" title="Bing Keyword Tool">Bing</a></li>
+                        <li><a href="/ebay-keyword-tool" title="eBay Keyword Tool">eBay</a></li>
+                        <li><a href="/walmart-keyword-tool" title="Walmart Keyword Tool">Walmart</a></li>
+                        <li><a href="/google-shopping-keyword-tool" title="Google Shopping Keyword Tool">Shopping</a></li>
+                        <li><a href="/home-depot-keyword-tool" title="Home Depot Keyword Tool">Home Depot</a></li>
+                    </ul>
+                    <a class="footer-more" href="/keyword-tools">All keyword tools</a>
+                </div>
+            </div>
+
+            <div class="footer-band footer-band-meta">
+                <div class="footer-section">
+                    <h2 class="footer-heading">Learn</h2>
+                    <ul>
+                        <li><a href="/learn" title="Learn keyword research for SEO and AEO">Learn Hub</a></li>
+                        <li><a href="/faq" title="Frequently asked questions">FAQ</a></li>
+                        <li><a href="/learn/amazon" title="Amazon keyword research guides">Amazon Keyword Research</a></li>
+                        <li><a href="/learn/youtube" title="YouTube keyword research guides">YouTube Keyword Research</a></li>
+                        <li><a href="/learn/what-is-answer-engine-optimization" title="What is Answer Engine Optimization?">What is AEO?</a></li>
+                        <li><a href="/learn/what-is-keyword-score" title="What is Keyword Score?">What is Keyword Score?</a></li>
+                        <li><a href="/learn/wildcard-keyword-research" title="Wildcard keyword research with asterisk search">Wildcard Keyword Research</a></li>
+                        <li><a href="/learn#only-on-ktd" title="Only on KTD: features no other keyword tool ships">Only on KTD</a></li>
+                        <li><a href="/learn/what-are-ai-tokens" title="What are AI Tokens?">What are AI Tokens?</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h2 class="footer-heading">Company</h2>
+                    <ul>
+                        <li><a href="/why-ktd-is-the-best-keyword-tool" title="Why Keyword Tool Dominator">Why KTD?</a></li>
+                        <li><a href="/about-the-founder" title="About the founder">About the Founder</a></li>
+                        <li><a href="/pricing" title="Pricing plans">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h2 class="footer-heading">Support</h2>
+                    <ul>
+                        <li><a href="/support" title="Support">Support</a></li>
+                        <li><a href="/contact" title="Contact">Contact</a></li>
+                        <li><a href="/affiliates" title="Affiliate program">Affiliate Program</a></li>
+                        <li><a href="/refund" title="Money-back guarantee">Money-Back Guarantee</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="footer-utils">
+            <span class="footer-utils-label">Utilities</span>
+            <nav class="footer-utils-links" aria-label="Keyword utilities">
+                <a href="/keyword-density-checker" title="Keyword density checker">Density checker</a>
+                <a href="/word-counter" title="Word counter">Word counter</a>
+                <a href="/word-frequency-counter" title="Word frequency counter">Word frequency</a>
+                <a href="/character-counter" title="Character counter">Character counter</a>
+                <a class="footer-utils-all" href="/keyword-utilities" title="All keyword utilities">All utilities</a>
+            </nav>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">
+                2010 - 2026 © <a href="/">Keyword Tool Dominator</a>  -  All Rights Reserved
+            </p>
+            <p class="footer-legal">
+                <a href="/privacy" title="Privacy policy">Privacy</a>
+                <span aria-hidden="true">·</span>
+                <a href="/terms" title="Terms of Service">Terms of Service</a>
+            </p>
+            <p class="footer-disclaimer">All brands and brand icons are trademarks of their respective owners.</p>
+            <a class="footer-top" href="#site-header" onclick="document.documentElement.scrollTo({top:0});var b=document.querySelector('.site-header .brand-lockup');if(b)b.focus({preventScroll:true});return false;" title="Back to top">
+                <span class="footer-top-label">Top</span>
+            </a>
+        </div>
+    </div>
+</footer>
+
+    <script src="/js/jquery.min.js" defer></script>
+    <script src="/js/site.js?v=9geNTyjMYR4WlKL6y_Svr8znSEwXWfiqT6n-Vhpj_BU" defer></script>
+    <script src="/js/notification.js?v=EHODJ-BVxguant-3pLQkCFUJpatIwE6uZdKHi2odo0M" defer></script>
+    <script src="/js/ktd-icons.js?v=vkTP38HeCzbNsqGyhrXNkgexfu3LjYbchCG3yl80L90" defer></script>
+    
+    <script>
+        var aurl = '/keyword-tool/process';
+        var calRankurl = '/keywordtool/calcrank';
+
+        var source = 'youtube';
+        var sourceChange = false;
+
+        var country = 'us';
+        var countryChange = false;
+
+        var autoSearch = false;
+
+        var cDd;
+        var lDd;
+    </script>
+    <script>
+        const ctaCloseMe = document.getElementById('lnkCloseCta');
+        const toBeHidden = document.querySelector('.cta-overlay');
+        const ctaCnt = document.querySelector('.cta-cnt');
+
+        if (ctaCloseMe) {
+            ctaCloseMe.addEventListener('click', hideCta);
+        }
+        if (toBeHidden) {
+            toBeHidden.addEventListener('click', function (event) {
+                if (event.target === toBeHidden) {
+                    hideCta();
+                }
+            });
+        }
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape' && toBeHidden && toBeHidden.style.display !== 'none') {
+                hideCta();
+            }
+        });
+
+        function hideCta() {
+            if (toBeHidden) toBeHidden.style.display = 'none';
+            if (ctaCnt) ctaCnt.classList.remove('show');
+        }
+
+        function showCta() {
+            if (!toBeHidden) return;
+            toBeHidden.style.display = 'flex';
+            toBeHidden.scrollTop = 0;
+            const ctaPanel = toBeHidden.querySelector('.cta');
+            if (ctaPanel) ctaPanel.scrollTop = 0;
+            setTimeout(function () {
+                if (ctaCnt) ctaCnt.classList.add('show');
+            }, 250);
+        }
+    </script>
+
+    <script>
+    window.ktdTurnstileEnabled = false;
+    window.ktdTurnstileSiteKey = "";
+</script>
+
+    <script src="/js/kt.js?v=73J1nk3_ABZitm6BFYKPXi3RTkcmkipOLnooElmMoXU" defer></script>
+    <script src="/js/kl-modal.js?v=6YjDPwhAHxTJJ468e9lJstVD-iswQL-gF3CvXwzm6xY" defer></script>
+    <script src="/js/kl.js?v=jl_xLPa2cMtuZ5AKF3DQfS46luG9VqLn0ilT-22JUCE" defer></script>
+
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        (function () {
+            try { localStorage.removeItem('ktd-consent'); } catch (e) { }
+            var secure = location.protocol === 'https:' ? '; Secure' : '';
+            document.cookie = 'ktd_consent=; path=/; max-age=0; SameSite=Lax' + secure;
+            if (/(^|\.)keywordtooldominator\.com$/.test(location.hostname)) {
+                document.cookie = 'ktd_consent=; path=/; domain=.keywordtooldominator.com; max-age=0; SameSite=Lax' + secure;
+            }
+        })();
+        (function () {
+            var u = new URL(window.location.href);
+            if (!u.searchParams.has('_gl')) return;
+            u.searchParams.delete('_gl');
+            var q = u.searchParams.toString();
+            history.replaceState(null, '', u.pathname + (q ? '?' + q : '') + u.hash);
+        })();
+        (function () {
+            var started = false;
+            window.ktdLoadAnalytics = function () {
+                if (started) return;
+                started = true;
+                gtag('js', new Date());
+                gtag('config', 'G-ZK73QN4790', { anonymize_ip: true });
+                var s = document.createElement('script');
+                s.async = true;
+                s.src = 'https://www.googletagmanager.com/gtag/js?id=G-ZK73QN4790';
+                document.head.appendChild(s);
+            };
+            function schedule() {
+                if ('requestIdleCallback' in window) {
+                    requestIdleCallback(window.ktdLoadAnalytics, { timeout: 2000 });
+                } else {
+                    window.addEventListener('load', function () { setTimeout(window.ktdLoadAnalytics, 1); });
+                }
+            }
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', schedule);
+            } else {
+                schedule();
+            }
+        })();
+    </script>
+    <script src="/js/ktd-track.js?v=51jol8xI46OHpemRcw0yb6aa3LbFyXOvvQW8MI1l8aA" defer></script>
+    <script src="/js/af.js?v=iQtMEHkSOjni9WLmK1tPtEAzFaaI37KQYZNk1aEJlxA" defer></script>
+</body>
+</html>

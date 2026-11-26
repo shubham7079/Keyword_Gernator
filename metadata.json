@@ -1,0 +1,6 @@
+{
+  "name": "TubePulse — YouTube Viral Keyword Finder",
+  "description": "Live YouTube and web autocomplete keyword research tool that finds 50+ high-search, viral, and Home-Tab-ready keywords for any video topic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
